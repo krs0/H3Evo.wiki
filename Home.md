@@ -9,11 +9,6 @@ Heavenly Forge: A new fan made faction, adding a fresh layer of strategy and con
 Additional Mods and Changes: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.
 
 
-
-# Heavenly Forge
-For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
-
-
 # HotA
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
@@ -42,6 +37,9 @@ Disabled werewolves because they exist in ToW mod
 Used submods:
 Third upgrades
 New neutral creatures
+
+# Heavenly Forge
+For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
 
 Plague tent added to Necropolis instead of the first Aid tent. It casts only plague (unlike Andruids version that casts poison as well). Hero Bubonic with specialty Plague Tent
 
