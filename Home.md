@@ -15,8 +15,13 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 ## Notable missing HotA features from VCMI:
 * Factory
 * Spell research
+* Arena mode
+
 ## Changes
-* Warehouses made more random: (now they behave more like windmills). In HotA they are mines basicaly, that you had to visit each week
+* Warehouses made more random (now they behave more like a windmill for one resource).
+_WoodWarehouse _and _OreWarehouse _will give 7-14 of respective resource
+_CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource.
+
 * Small prison template removed, because it does not fit aesthetically with the rest of objects
 
 
