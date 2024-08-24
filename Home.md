@@ -11,11 +11,12 @@ Additional Mods and Changes: Various smaller mods and tweaks have been integrate
 
 
 # Heavenly Forge
-For information about the mod you can visit the official page [here](https://h3hota.com/) or this wiki page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
+For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
 
 
 # HotA
-For detailed information on the Horn of the Abyss mod, you can visit this wiki [here](https://heroes.thelazy.net//index.php/Main_Page)
+For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
+
 ## Notable missing HotA features from VCMI:
 * Factory
 * Spell research
