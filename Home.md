@@ -13,7 +13,7 @@ Additional Mods and Changes: Various smaller mods and tweaks have been integrate
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
 ## Notable missing HotA features from VCMI:  
-* Factory  
+* Factory faction  
 * Spell research  
 * Arena mode  
 
