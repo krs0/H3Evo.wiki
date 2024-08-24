@@ -12,7 +12,7 @@ Additional Mods and Changes: Various smaller mods and tweaks have been integrate
 # HotA
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
-## Notable missing HotA features from VCMI:  
+## Notable missing HotA features from VCMI  
 * Factory faction  
 * Spell research  
 * Arena mode  
@@ -22,8 +22,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > _WoodWarehouse _and _OreWarehouse _will give 7-14 of the respective resource  
 > _CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource  
 * Experimental Shop rewards _Drake Golems_ instead of _Giants_  
-* _Ancient Lamp_ appears now only on _snow_ terrain. On _sand_ terrain it is replaced by _Mirage Lamp_ (rewards randomly _Master Genies_ or _Efreet Sultans_. See _Mirage Lamp_ for more details)
-* Small prison template removed (it did not fit aesthetically with the rest of objects)  
+* _Ancient Lamp_ appears now only on _snow_ terrain. On _sand_ terrain it is replaced by _Mirage Lamp_ (rewards randomly _Master Genies_ or _Efreet Sultans_. See _Mirage Lamp_ for more details) 
 
 # WoG
 From WoG only a small part is used:
@@ -31,6 +30,21 @@ From WoG only a small part is used:
 * H3 Data patches - 
 * Map decorations - 
 * WoG graphic fixes mod - This mod contains many improvements on SoD, HotA and WoG assets, as well as adding tons of new assets.
+
+New neutral creatures:
+Ghost
+Gorynych
+Warzealot
+Arcticsharpshooter
+Lavasharpshooter
+Nightmare
+Hellsteed
+Santagremlin
+Sylvancentaur
+Wogsorceress
+Werewolf
+Dracolich
+
 
 Disabled objects: 
 Added only the green Treasure Chest,
