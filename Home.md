@@ -1,6 +1,17 @@
-Welcome to the H3Evo wiki!
+Welcome to the H3Evo Wiki!
+b
+H3Evo is an extensive mod for **Heroes of Might and Magic III** that builds upon the **Shadow of Death** (SoD) expansion and the **Horn of the Abyss** (HotA) fan expansion. The mod also adds a fan made brand-new faction called the **Heavenly Forge**, along with various other modifications and enhancements to add more balance and enrich the gameplay experience.
 
-**The foundation of this mod is: Shadow of Death + Horn of the Abyss. Other smaller mods were added and changes were made where seemed appropriate.**
+Mod Foundation
+Shadow of Death: The base game expansion providing additional campaigns, artifacts, and gameplay features.
+Horn of the Abyss (HotA): A well-known fan expansion that introduces the new Cove faction, new artifacts, gameplay mechanics, and balance changes.
+Heavenly Forge: A new faction added exclusively in the H3Evo mod, adding a fresh layer of strategy and content to the game.
+Additional Mods and Changes: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.
+For more detailed information on the Horn of the Abyss (HotA), you can visit the official wiki [here](https://heroes.thelazy.net//index.php/Main_Page).
+
+# Heavenly Forge
+For information about the mod you can visit the mods wiki page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
+
 
 # HotA
 ## Notable missing HotA features from VCMI:
