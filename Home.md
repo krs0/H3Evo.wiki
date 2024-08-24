@@ -1,5 +1,5 @@
-Welcome to the H3Evo Wiki!
-b
+Welcome to the H3Evo Wiki!  
+
 H3Evo is an extensive mod for **Heroes of Might and Magic III** that builds upon the **Shadow of Death** (SoD) expansion and the **Horn of the Abyss** (HotA) fan expansion. The mod also adds a fan made brand-new faction called the **Heavenly Forge**, along with various other modifications and enhancements to add more balance and enrich the gameplay experience.
 
 Mod Foundation
