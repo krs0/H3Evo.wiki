@@ -22,7 +22,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > _WoodWarehouse _and _OreWarehouse _will give 7-14 of the respective resource  
 > _CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource  
 * Experimental Shop rewards _Drake Golems_ instead of _Giants_  
-* _Ancient Lamp_ appears now only on snow terrain. On sand terrain it is replaced by Mirage Lamp (rewards randomly Master Genies or Efreet Sultans, see Mirage Lamp for details)
+* _Ancient Lamp_ appears now only on _snow_ terrain. On _sand_ terrain it is replaced by _Mirage Lamp_ (rewards randomly _Master Genies_ or _Efreet Sultans_. See _Mirage Lamp_ for more details)
 * Small prison template removed (it did not fit aesthetically with the rest of objects)  
 
 # WoG
