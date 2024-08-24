@@ -12,18 +12,17 @@ Additional Mods and Changes: Various smaller mods and tweaks have been integrate
 # HotA
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
-## Notable missing HotA features from VCMI:
-* Factory
-* Spell research
-* Arena mode
+## Notable missing HotA features from VCMI:  
+* Factory  
+* Spell research  
+* Arena mode  
 
 ## Changes
-* Warehouses made more random (now they behave more like a windmill for one resource).
-_WoodWarehouse _and _OreWarehouse _will give 7-14 of respective resource
-_CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource.
-
-* Small prison template removed, because it does not fit aesthetically with the rest of objects
-
+* **Warehouses** reward random number of resources (they behave more like a windmill for one resource).  
+> _WoodWarehouse _and _OreWarehouse _will give 7-14 of the respective resource  
+> _CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource  
+* Experimental Shop rewards _Drake Golems_ instead of _Giants_  
+* Small prison template removed (it did not fit aesthetically with the rest of objects)  
 
 # WoG
 From WoG only a small part is used:
