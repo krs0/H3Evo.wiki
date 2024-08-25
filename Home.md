@@ -32,10 +32,10 @@ From WoG only a small part is used:
 * WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
 
 ## Changes
-Disabled all variations of Treasure chest. (only the green Treasure Chest added)
-Removed small prison. HotA 1.7 version will be used.
-Reverted Shrine Of Magic Level 3 graphics changes.
-Disabled werewolves and their dwelling, because they exist also in ToW mod.
+* Disabled all variations of Treasure chest. (only the green Treasure Chest added)  
+* Removed small prison. HotA 1.7 version will be used.  
+* Reverted Shrine Of Magic Level 3 graphics changes.  
+* Disabled werewolves and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
 Used submods:
