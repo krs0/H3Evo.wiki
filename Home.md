@@ -39,7 +39,7 @@ From WoG only a small part is used:
 
 # Tides of War (ToW)
 Used submods:
-Third upgrades
+Third upgrades  
 New neutral creatures
 
 # Heavenly Forge
