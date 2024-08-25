@@ -38,9 +38,9 @@ From WoG only a small part is used:
 * Disabled werewolves and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
-Used submods:
-Third upgrades  
-New neutral creatures
+From ToW only new creatures are used:
+Alternative Creatures (1 new alternative creature for each SoD faction) 
+New neutral creatures **Mermaid**, **Ghost**, **Dread Skipper**
 
 # Heavenly Forge
 For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
