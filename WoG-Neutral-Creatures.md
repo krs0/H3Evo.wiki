@@ -29,6 +29,19 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged**: Double Shot <br> - **Merry**: Passive effect similar to the Mirth spell <br> - **No Melee Penalty** |
 | **Weekly Growth**     | 7 per week                                                                                           | 
 
+**Ghost** 
+| **Stats**             |                                                                                                                                                                     |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 3                                                                                                                                                                              |
+| **Attack Skill**      | 11                                                                                                                                                                             |
+| **Defense Skill**     | 8                                                                                                                                                                              |
+| **Shots**             | N/A                                                                                                                                                                            |
+| **Damage**            | 1-2                                                                                                                                                                            |
+| **Health**            | 5                                                                                                                                                                              |
+| **Speed**             | 8                                                                                                                                                                              |
+| **Cost**              | N/A*                                                                                                                                                                           |
+| **Special Abilities** | - **Undead**. <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
+
 **Arctic Sharpshooter**
 
 | **Stats**             |                                                                                   |
@@ -93,7 +106,7 @@ New neutral creatures:
 
 | **Stats**             |                                                                                               |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                          |
+| **Level**             | 6                                                                                                          |
 | **Attack Skill**      | 14                                                                                                         |
 | **Defense Skill**     | 10                                                                                                         |
 | **Shots**             | 24                                                                                                         |
@@ -108,7 +121,7 @@ New neutral creatures:
 
 | **Stats**             |                                                                                                      |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                                 |
+| **Level**             | 6                                                                                                                 |
 | **Attack Skill**      | 15                                                                                                                |
 | **Defense Skill**     | 13                                                                                                                |
 | **Shots**             | 24                                                                                                                |
@@ -118,19 +131,6 @@ New neutral creatures:
 | **Cost**              | 600 gold                                                                                                          |
 | **Special Abilities** | - **Ranged Spellcaster**: Various spells based on stack size and chance <br>|
 | **Weekly Growth**     | 2 per week                                                                                                |
-
-**Ghost** 
-| **Stats**             |                                                                                                                                                                     |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 3                                                                                                                                                                              |
-| **Attack Skill**      | 11                                                                                                                                                                             |
-| **Defense Skill**     | 8                                                                                                                                                                              |
-| **Shots**             | N/A                                                                                                                                                                            |
-| **Damage**            | 1-2                                                                                                                                                                            |
-| **Health**            | 5                                                                                                                                                                              |
-| **Speed**             | 8                                                                                                                                                                              |
-| **Cost**              | N/A*                                                                                                                                                                           |
-| **Special Abilities** | - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
 
 **Gorynych** 
 
