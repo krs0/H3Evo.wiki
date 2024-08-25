@@ -66,6 +66,7 @@ Recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-att
 
 
 ![CPrL171M](https://github.com/user-attachments/assets/f60b0cc5-b83b-4248-8f96-fc3df7fac5a2) **Lava Sharpshooter**
+Recruited from **Rock Covered Position** ![Zavg1710](https://github.com/user-attachments/assets/5763e8fa-7503-4f1c-8e8e-72a153b5a0c4)
 
 | **Stats**             |                                                                                    |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
