@@ -48,7 +48,7 @@ Recruited from **Sylvan Homestead** ![Zcg19202](https://github.com/user-attachme
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
 
 
-![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**  
+![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**
 Recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-attachments/assets/ff18da10-bdda-46cd-bb2e-f19a054fe5f9)
 
 | **Stats**             |                                                                                   |
