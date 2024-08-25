@@ -26,7 +26,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 
 # WoG
 From WoG only a small part is used:
-* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - Arcticsharpshooter, Lavasharpshooter, Nightmare, Hellsteed, Santagremlin, Sylvancentaur, Wogsorceress, Warzealot, Ghost, Gorynych, Dracolich
+* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - Santagremlin, Sylvancentaur, Ghost, Arcticsharpshooter, Lavasharpshooter, Nightmare, Hellsteed, Wogsorceress, Warzealot, Gorynych, Dracolich
 * H3 Data patches - 
 * Map decorations - 
 * WoG graphic fixes mod - This mod contains many improvements on SoD, HotA and WoG assets, as well as adding tons of new assets.
