@@ -9,7 +9,7 @@ Heavenly Forge: A new fan made faction, adding a fresh layer of strategy and con
 Additional Mods and Changes: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.
 
 
-# HotA
+# SoD + HotA
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
 ## Notable missing HotA features from VCMI  
@@ -23,6 +23,12 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > _CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource  
 * Experimental Shop rewards _Drake Golems_ instead of _Giants_  
 * _Ancient Lamp_ appears now only on _snow_ terrain. On _sand_ terrain it is replaced by _Mirage Lamp_ (rewards randomly _Master Genies_ or _Efreet Sultans_. See _Mirage Lamp_ for more details) 
+* Dimension door (DD) balance changes
+> DD can be used 1x per day, exception being 2x per day for XL+U or bigger maps (41472 tiles) or if hero has expert air magic  
+> DD doesn't work into tiles under Fog of War (unlike H3) 
+> DD will hint regarding tile being incompatible terrain type: water/land. (unlike H3)  
+> DD on incompatible terrain (water/land) will not spend mana, movement or decrease the allowed casts per day. (unlike H3)  
+> DD will initiate a fight upon landing on tile adjacent to neutral creature  
 
 # WoG
 From WoG only a small part is used:
