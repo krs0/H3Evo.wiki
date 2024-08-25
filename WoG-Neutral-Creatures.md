@@ -81,10 +81,9 @@ Recruited from **Rock Covered Position** ![Zavg1710](https://github.com/user-att
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Fire Shield** <br> - **Immune to Fear** <br> - **No Obstacle Penalty** <br> - **No Range Penalty** |
 | **Weekly Growth**     | 3 per week                                                                                               |
 
-Can be recruited in: Rock Covered Position
-
 
 ![CPrL195Z](https://github.com/user-attachments/assets/b1e28ef9-3cea-405e-8ec4-160048ae465c) **Hell Steed**
+Can be recruited from **Hell Rift** ![ÍÍRift11](https://github.com/user-attachments/assets/03064f2d-fd96-4fad-a9c1-2b52af7216cf)
 
 | **Stats**             |                                                                                    |
 |-----------------------|--------------------------------------------------------------------------------------------------|
@@ -101,6 +100,7 @@ Can be recruited in: Rock Covered Position
 
 
 ![CPrL172M](https://github.com/user-attachments/assets/f78a6599-a619-4489-9ba9-30aeaa0d56ef) **Nightmare**
+Can be recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-attachments/assets/7c03c7ab-af40-42fe-a5ce-0feca131d966)
 
 | **Stats**             |                                                                                    |
 |-----------------------|-------------------------------------------------------------------------------------------------|
