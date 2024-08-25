@@ -117,6 +117,7 @@ Can be recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-a
 
 
 ![CPrL169M](https://github.com/user-attachments/assets/4f25168f-c911-4ccf-a73c-ace6d6c84c6f) **War Zealot**
+Can be recruited from **Lost Friary** ![apzea001](https://github.com/user-attachments/assets/4f5c929e-b9b0-4b29-8b22-5d1fc88583dd)
 
 | **Stats**             |                                                                                               |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -133,6 +134,7 @@ Can be recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-a
 
 
 ![CPrL193Z](https://github.com/user-attachments/assets/50f54365-fca5-4d40-a70d-ac18ca124c10) **Sorceress**
+Can be recruited from **Enchanted Tower** ![ÍSpire26](https://github.com/user-attachments/assets/4c7698ad-d43f-4553-9f05-6c2235388367)
 
 | **Stats**             |                                                                                                      |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -148,7 +150,8 @@ Can be recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-a
 | **Weekly Growth**     | 2 per week                                                                                                |
 
 
-![CPrL168M](https://github.com/user-attachments/assets/f2a56dd3-27bb-41d2-9941-568c68d4af9d) **Gorynych** 
+![CPrL168M](https://github.com/user-attachments/assets/f2a56dd3-27bb-41d2-9941-568c68d4af9d) **Gorynych**
+Can be recruited from **Vast Cavern** ![Avg172b7](https://github.com/user-attachments/assets/4cb05b1c-cbc5-42ff-9aa9-0e9c90f3cd7d)
 
 | **Stats**             |                                                                                              |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -165,6 +168,7 @@ Can be recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-a
 
 
 ![CPrL196Z](https://github.com/user-attachments/assets/2a9d4433-8a14-4292-98fa-7b3d10c7be90) **Dracolich**
+Can be recruited from **Dragon Graveyard** ![Zcg19613](https://github.com/user-attachments/assets/38fbde5d-9cdb-4d30-8f45-09d9ba0c393d)
 
 | **Stats**             |                                                                                            |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
