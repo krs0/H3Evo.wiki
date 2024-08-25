@@ -40,7 +40,7 @@ New neutral creatures:
 | **Health**            | 5                                                                                                                                                                              |
 | **Speed**             | 8                                                                                                                                                                              |
 | **Cost**              | N/A*                                                                                                                                                                           |
-| **Special Abilities** | - **Undead**. <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
+| **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
 
 **Arctic Sharpshooter**
 
@@ -158,6 +158,6 @@ New neutral creatures:
 | **Damage**            | 50-80                                                                                                   |
 | **Health**            | 800                                                                                                     |
 | **Speed**             | 16                                                                                                      |
-| **Cost**              | 25,000 gold                                                                                             |
+| **Cost**              | 25,000 gold + 15 Mercury                                                                                           |
 | **Special Abilities** | - **Ranged**: Death Cloud Ranged Attack <br> - **Flying** <br> - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **-1 Enemy Morale** <br> - **Block**: 20% chance of receiving no damage from any attack <br> - **20% Magic Resistance** |
 | **Weekly Growth**     | 1 per week                                                                                             |
