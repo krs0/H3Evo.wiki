@@ -34,18 +34,7 @@ recruited from **Sylvan Homestead** ![Zcg19202](https://github.com/user-attachme
 | **Weekly Growth**     | 7 per week                                                                                           | 
 
 
-![CPrL159G](https://github.com/user-attachments/assets/dc3efd59-b880-4573-989f-8ed24b4aaae6)  **Ghost** 
-| **Stats**             |                                                                                                                                                                     |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 3                                                                                                                                                                              |
-| **Attack Skill**      | 11                                                                                                                                                                             |
-| **Defense Skill**     | 8                                                                                                                                                                              |
-| **Shots**             | N/A                                                                                                                                                                            |
-| **Damage**            | 1-2                                                                                                                                                                            |
-| **Health**            | 5                                                                                                                                                                              |
-| **Speed**             | 8                                                                                                                                                                              |
-| **Cost**              | N/A*                                                                                                                                                                           |
-| **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
+ 
 
 
 ![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**
@@ -63,7 +52,6 @@ recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-att
 | **Cost**              | 500 gold                                                                                                  |
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Air Shield** <br> - **Immune to Fear** <br> - **No Obstacle Penalty** <br> - **No Range Penalty** |
 | **Weekly Growth**     | 3 per week                                                                                                |
-
 
 ![CPrL171M](https://github.com/user-attachments/assets/f60b0cc5-b83b-4248-8f96-fc3df7fac5a2) **Lava Sharpshooter**
 recruited from **Rock Covered Position** ![Zavg1710](https://github.com/user-attachments/assets/5763e8fa-7503-4f1c-8e8e-72a153b5a0c4)
