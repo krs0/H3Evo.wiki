@@ -12,7 +12,7 @@ New neutral creatures:
 | **Speed**             | 5                                                                                                                      |
 | **Cost**              | 200 gold                                                                                                               |
 | **Special Abilities** | - **Ice Bolt**: Magic/ranged attack<br> - **Summon Guards**: At the start of a battle, level 1 Gremlins appear around stacks of Santa Gremlins. The guard number equals the number of Santa Gremlins. Guards only retaliate and transform into normal units once the Santa Gremlins are destroyed.|
-| **Weekly Growth**     | 2 per day                                                                                                |    
+| **Weekly Growth**     | 16 per week                                                                                                |    
 
 **Arctic Sharpshooter**
 
