@@ -33,8 +33,8 @@ From WoG only a small part is used:
 
 ## Changes
 * Disabled all variations of Treasure chest. (only the green Treasure Chest added)  
-* Removed small prison. HotA 1.7 version will be used.  
-* Reverted Shrine Of Magic Level 3 graphics changes.  
+* Removed small prison. (HotA 1.7 version will be used)  
+* Reverted subpar Shrine Of Magic Level 3 graphics changes.  
 * Disabled werewolves and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
