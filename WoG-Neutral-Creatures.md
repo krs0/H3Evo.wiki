@@ -12,7 +12,22 @@ New neutral creatures:
 | **Speed**             | 5                                                                                                                      |
 | **Cost**              | 200 gold                                                                                                               |
 | **Special Abilities** | - **Ice Bolt**: Magic/ranged attack<br> - **Summon Guards**: At the start of a battle, level 1 Gremlins appear around stacks of Santa Gremlins. The guard number equals the number of Santa Gremlins. Guards only retaliate and transform into normal units once the Santa Gremlins are destroyed.|
-| **Weekly Growth**     | 16 per week                                                                                                |    
+| **Weekly Growth**     | 16 per week                                                                                                |   
+
+**Sylvan Centaur**
+
+| **Stats**             |                                                                                    |
+|-----------------------|------------------------------------------------------------------------------------------------------|
+| **Level**             | 3                                                                                                    |
+| **Attack Skill**      | 10                                                                                                   |
+| **Defense Skill**     | 5                                                                                                    |
+| **Shots**             | 24                                                                                                   |
+| **Damage**            | 4-6                                                                                                  |
+| **Health**            | 15                                                                                                   |
+| **Speed**             | 8                                                                                                    |
+| **Cost**              | 250 gold                                                                                             |
+| **Special Abilities** | - **Ranged**: Double Shot <br> - **Merry**: Passive effect similar to the Mirth spell <br> - **No Melee Penalty** |
+| **Weekly Growth**     | 7 per week                                                                                           | 
 
 **Arctic Sharpshooter**
 
@@ -74,21 +89,6 @@ New neutral creatures:
 | **Special Abilities** | - **Improved Death Stare** <br> - **Immune to Mind Spells** <br> - **Immune to Fear**           |
 | **Weekly Growth**     | 2 per week                                                                                     |
 
-**Sylvan Centaur**
-
-| **Stats**             |                                                                                    |
-|-----------------------|------------------------------------------------------------------------------------------------------|
-| **Level**             | 3                                                                                                    |
-| **Attack Skill**      | 10                                                                                                   |
-| **Defense Skill**     | 5                                                                                                    |
-| **Shots**             | 24                                                                                                   |
-| **Damage**            | 4-6                                                                                                  |
-| **Health**            | 15                                                                                                   |
-| **Speed**             | 8                                                                                                    |
-| **Cost**              | 250 gold                                                                                             |
-| **Special Abilities** | - **Ranged**: Double Shot <br> - **Merry**: Passive effect similar to the Mirth spell <br> - **No Melee Penalty** |
-| **Weekly Growth**     | 7 per week                                                                                           |
-
 **War Zealot**
 
 | **Stats**             |                                                                                               |
@@ -116,7 +116,8 @@ New neutral creatures:
 | **Health**            | 35                                                                                                                |
 | **Speed**             | 8                                                                                                                 |
 | **Cost**              | 600 gold                                                                                                          |
-| **Special Abilities** | - **Ranged Spellcaster**: Various spells based on stack size and chance <br> - **Weekly Growth**: 2 per week      |
+| **Special Abilities** | - **Ranged Spellcaster**: Various spells based on stack size and chance <br>|
+| **Weekly Growth**     | 2 per week                                                                                                |
 
 **Ghost** 
 | **Stats**             |                                                                                                                                                                     |
