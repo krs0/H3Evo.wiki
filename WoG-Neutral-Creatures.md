@@ -1,6 +1,8 @@
 New neutral creatures:
 
 ![CPrL173M](https://github.com/user-attachments/assets/61c73bdd-058e-45ea-b655-4598ef8f97ce) **Santa Gremlin** 
+Recruited from **Snowman** ![Zsgdw001](https://github.com/user-attachments/assets/beb2c7fd-6ad8-468a-b1f8-06e8b0d2aaa0)
+
 | **Stats**             |                                                                                                       |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Level**             | 3                                                                                                                      |
@@ -16,6 +18,7 @@ New neutral creatures:
 
 
 ![CPrL192Z](https://github.com/user-attachments/assets/5e0436bc-a02b-41fe-bc11-3086af19d8c1) **Sylvan Centaur**
+Recruited from **Sylvan Homestead** ![Zcg19202](https://github.com/user-attachments/assets/7b2dd222-efa7-456b-a6e1-f0c332e373b2)
 
 | **Stats**             |                                                                                    |
 |-----------------------|------------------------------------------------------------------------------------------------------|
@@ -45,7 +48,8 @@ New neutral creatures:
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
 
 
-![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**
+![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**  
+Recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-attachments/assets/ff18da10-bdda-46cd-bb2e-f19a054fe5f9)
 
 | **Stats**             |                                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------------------|
@@ -75,6 +79,8 @@ New neutral creatures:
 | **Cost**              | 500 gold                                                                                                 |
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Fire Shield** <br> - **Immune to Fear** <br> - **No Obstacle Penalty** <br> - **No Range Penalty** |
 | **Weekly Growth**     | 3 per week                                                                                               |
+
+Can be recruited in: Rock Covered Position
 
 
 ![CPrL195Z](https://github.com/user-attachments/assets/b1e28ef9-3cea-405e-8ec4-160048ae465c) **Hell Steed**
