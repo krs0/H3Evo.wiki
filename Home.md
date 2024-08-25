@@ -29,7 +29,7 @@ From WoG only a small part is used:
 * [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - Santagremlin, Sylvancentaur, Ghost, Arcticsharpshooter, Lavasharpshooter, Nightmare, Hellsteed, Wogsorceress, Warzealot, Gorynych, Dracolich
 * H3 Data patches - WoG Improvements to original Heroes III assets.
 * Map decorations - WoG Improvements to original Heroes III assets.
-* WoG graphic fixes mod - This mod contains many improvements on SoD, HotA and WoG assets! as well as adding tons of new ones. Official forum [here](http://wforum.heroes35.net/showthread.php?tid=5352&page=1)
+* WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
 
 
 Disabled objects: 
