@@ -1,6 +1,6 @@
 New neutral creatures:
 
-**Santa Gremlin**
+![CPrL173M](https://github.com/user-attachments/assets/61c73bdd-058e-45ea-b655-4598ef8f97ce) **Santa Gremlin** 
 | **Stats**             |                                                                                                       |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------|
 | **Level**             | 3                                                                                                                      |
@@ -14,7 +14,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ice Bolt**: Magic/ranged attack<br> - **Summon Guards**: At the start of a battle, level 1 Gremlins appear around stacks of Santa Gremlins. The guard number equals the number of Santa Gremlins. Guards only retaliate and transform into normal units once the Santa Gremlins are destroyed.|
 | **Weekly Growth**     | 16 per week                                                                                                |   
 
-**Sylvan Centaur**
+![CPrL192Z](https://github.com/user-attachments/assets/5e0436bc-a02b-41fe-bc11-3086af19d8c1) **Sylvan Centaur**
 
 | **Stats**             |                                                                                    |
 |-----------------------|------------------------------------------------------------------------------------------------------|
@@ -29,7 +29,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged**: Double Shot <br> - **Merry**: Passive effect similar to the Mirth spell <br> - **No Melee Penalty** |
 | **Weekly Growth**     | 7 per week                                                                                           | 
 
-**Ghost** 
+![CPrL159G](https://github.com/user-attachments/assets/dc3efd59-b880-4573-989f-8ed24b4aaae6)  **Ghost** 
 | **Stats**             |                                                                                                                                                                     |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Level**             | 3                                                                                                                                                                              |
@@ -42,7 +42,7 @@ New neutral creatures:
 | **Cost**              | N/A*                                                                                                                                                                           |
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Soul Gatherer**: Enemies killed by Ghosts become Ghosts and are added to the attacking stack. <br> - **Immune to Fear** <br> (*Ghosts cannot be recruited from external dwellings*) |  
 
-**Arctic Sharpshooter**
+![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**
 
 | **Stats**             |                                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Air Shield** <br> - **Immune to Fear** <br> - **No Obstacle Penalty** <br> - **No Range Penalty** |
 | **Weekly Growth**     | 3 per week                                                                                                |
 
-**Lava Sharpshooter**
+![CPrL171M](https://github.com/user-attachments/assets/f60b0cc5-b83b-4248-8f96-fc3df7fac5a2) **Lava Sharpshooter**
 
 | **Stats**             |                                                                                    |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
@@ -72,7 +72,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Fire Shield** <br> - **Immune to Fear** <br> - **No Obstacle Penalty** <br> - **No Range Penalty** |
 | **Weekly Growth**     | 3 per week                                                                                               |
 
-**Hell Steed**
+![CPrL195Z](https://github.com/user-attachments/assets/b1e28ef9-3cea-405e-8ec4-160048ae465c) **Hell Steed**
 
 | **Stats**             |                                                                                    |
 |-----------------------|--------------------------------------------------------------------------------------------------|
@@ -87,7 +87,7 @@ New neutral creatures:
 | **Special Abilities** | - **Fire Shield** <br> - **Immune to Fire** <br> - **Fire Wall Attack**                           |
 | **Weekly Growth**     | 2 per week                                                                                      |
 
-**Nightmare**
+![CPrL172M](https://github.com/user-attachments/assets/f78a6599-a619-4489-9ba9-30aeaa0d56ef) **Nightmare**
 
 | **Stats**             |                                                                                    |
 |-----------------------|-------------------------------------------------------------------------------------------------|
@@ -102,7 +102,7 @@ New neutral creatures:
 | **Special Abilities** | - **Improved Death Stare** <br> - **Immune to Mind Spells** <br> - **Immune to Fear**           |
 | **Weekly Growth**     | 2 per week                                                                                     |
 
-**War Zealot**
+![CPrL169M](https://github.com/user-attachments/assets/4f25168f-c911-4ccf-a73c-ace6d6c84c6f) **War Zealot**
 
 | **Stats**             |                                                                                               |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -117,7 +117,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged** <br> - **No Melee Penalty** <br> - **Magic Mirror** <br> - **Immune to Fear**                   |
 | **Weekly Growth**     | 2 per week                                                                                                 |
 
-**Sorceress**
+![CPrL193Z](https://github.com/user-attachments/assets/50f54365-fca5-4d40-a70d-ac18ca124c10) **Sorceress**
 
 | **Stats**             |                                                                                                      |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -132,7 +132,7 @@ New neutral creatures:
 | **Special Abilities** | - **Ranged Spellcaster**: Various spells based on stack size and chance <br>|
 | **Weekly Growth**     | 2 per week                                                                                                |
 
-**Gorynych** 
+![CPrL168M](https://github.com/user-attachments/assets/f2a56dd3-27bb-41d2-9941-568c68d4af9d) **Gorynych** 
 
 | **Stats**             |                                                                                              |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -145,9 +145,9 @@ New neutral creatures:
 | **Speed**             | 8                                                                                                          |
 | **Cost**              | 3,500 gold                                                                                                 |
 | **Special Abilities** | - **Hydra-Headed Attack** <br> - **No Retaliation** <br> - **Flying** <br> - **Immune to Fear**              |
-| **Weekly Growth**     | 1 per week   
+| **Weekly Growth**     | 1 per week |  
 
-**Dracolich**
+![CPrL196Z](https://github.com/user-attachments/assets/2a9d4433-8a14-4292-98fa-7b3d10c7be90) **Dracolich**
 
 | **Stats**             |                                                                                            |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
