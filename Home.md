@@ -2,11 +2,11 @@ Welcome to the H3Evo Wiki!
 
 H3Evo is an extensive mod for **Heroes of Might and Magic III** that builds upon the **Shadow of Death** (SoD) expansion and the **Horn of the Abyss** (HotA) fan expansion. The mod also adds a fan made brand-new faction called the **Heavenly Forge**, along with various other modifications and enhancements to add more balance and enrich the gameplay experience.
 
-Mod Foundation
-Shadow of Death: The base game expansion providing additional campaigns, artifacts, and gameplay features.
-Horn of the Abyss: A well-known fan expansion that introduces the new Cove faction, new artifacts, gameplay mechanics, and balance changes.
-Heavenly Forge: A new fan made faction, adding a fresh layer of strategy and content to the game.
-Additional Mods and Changes: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.
+## H3Evo builds and expands upon these mods
+* **Shadow of Death**: The base game expansion providing additional campaigns, artifacts, and gameplay features.  
+* **Horn of the Abyss**: A well-known fan expansion that introduces the new Cove faction, new artifacts, gameplay mechanics, and balance changes.  
+* **Heavenly Forge**: A new fan made faction, adding a fresh layer of strategy and content to the game.  
+* **Additional Mods and Changes**: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.  
 
 
 # HotA
@@ -44,12 +44,13 @@ From WoG only a small part is used:
 * Disabled werewolves and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
-From ToW only new creatures are used:
-Alternative Creatures (1 new alternative creature for each SoD faction) 
-New neutral creatures **Mermaid**, **Ghost**, **Dread Skipper**
+From ToW only new creatures are used:  
+* **Alternative Creatures** (1 new alternative creature for each SoD faction)  
+* New neutral creatures **Mermaid**, **Ghost**, **Dread Skipper**
 
 # Heavenly Forge
-For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)
+For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)  
+Various balance changes were applied to this mod.
 
 Plague tent added to Necropolis instead of the first Aid tent. It casts only plague (unlike Andruids version that casts poison as well). Hero Bubonic with specialty Plague Tent
 
