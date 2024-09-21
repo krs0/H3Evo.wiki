@@ -56,9 +56,27 @@ Various balance changes were applied to this mod:
 
 # Miscellaneous changes to SoD  
 For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/Miscellaneous-SoD-changes)  
-* Plague Tent and plague tent hero specialist added to Necropolis (Depends on Andruids original mod)
-> Plague tent added to Necropolis instead of the first Aid tent. It casts plague.  
-> Hero Bubonic with specialty Plague Tent
 
-* New artifact Cursed Lamp found on lava, gives Efreet
-* New artifact Mirage Lamp found on sand, gives Efreet of Genies
+## Artifact changes:
+* New artifact `Cursed Lamp` found on lava, gives Efreet
+* New artifact `Mirage Lamp` found on sand, gives Efreet of Genies  
+
+`Boots of Speed` - Changed class from Minor to Major
+`Pendant Of Second Sight` - Changed class from Major to Minor
+
+## Faction Changes
+### Inferno
+Castle Gate building cost reduced from 10,000 Gold to 5000 Gold  
+>   | Old Cost                    | New Cost                  |
+>   |-----------------------------|---------------------------|
+>   | 10,000 Gold, 5 Wood, 5 Ore  | 5,000 Gold, 5 Wood, 5 Ore |  
+* `Ash` now starts with Basic Fire Magic instead of Basic Eagle Eye
+
+### Necropolis
+* `Skeleton transformer` building cost increased from 1000 to 1500 gold
+* `Necromancy Amplifier` building cost increased from 1000 to 1500 gold  
+* New War Machine: `Plague tent` instead of the first Aid tent. It casts disease (attack and defense values reduced by 2 for a period of 3 rounds) (Depends on Andruids original Plague Tent mod)  
+* New Hero: `Bubonic` with specialty Plague Tent (Depends on Andruids original Plague Tent mod)
+
+### Dungeon
+* `Mana Vortex` building cost increased from 1000 to 2500 gold
