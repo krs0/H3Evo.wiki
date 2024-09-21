@@ -19,11 +19,11 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 
 ## Changes
 * **Warehouses** reward random number of resources (they behave more like a windmill for one resource).  
-> _WoodWarehouse _and _OreWarehouse _will give 7-14 of the respective resource  
-> _CrystalWarehouse_, _GemsWarehouse_, _SulfurWarehouse _and _MercuryWarehouse _will give 5-9 of the respective resource  
-* Experimental Shop rewards _Drake Golems_ instead of _Giants_  
-* _Ancient Lamp_ appears now only on _snow_ terrain. On _sand_ terrain it is replaced by _Mirage Lamp_ (rewards randomly _Master Genies_ or _Efreet Sultans_. See _Mirage Lamp_ for more details) 
-* Dimension door (DD) balance changes
+> `WoodWarehouse` and `OreWarehouse` will give 7-14 of the respective resource  
+> `CrystalWarehouse`, `GemsWarehouse`, `SulfurWarehouse` and `MercuryWarehouse` will give 5-9 of the respective resource  
+* `Experimental Shop` rewards `Drake Golems` instead of `Giants`  
+* `Ancient Lamp` appears now only on _snow_ terrain. On _sand_ terrain it is replaced by `Mirage Lamp` (rewards randomly `Master Genies` or `Efreet Sultans`. See `Mirage Lamp` for more details) 
+* `Dimension door` (DD) balance changes
 > DD can be used 1x per day, exception being 2x per day for XL+U or bigger maps (41472 tiles) or if hero has expert air magic  
 > DD doesn't work into tiles under Fog of War (unlike H3) 
 > DD will hint regarding tile being incompatible terrain type: water/land. (unlike H3)  
@@ -32,7 +32,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 
 # WoG
 From WoG only a small part is used:
-* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - Santagremlin, Sylvancentaur, Arcticsharpshooter, Lavasharpshooter, Nightmare, Hellsteed, Wogsorceress, Warzealot, Gorynych, Dracolich
+* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santagremlin`, `Sylvancentaur`, `Arcticsharpshooter`, `Lavasharpshooter`, `Nightmare`, `Hellsteed`, `Wogsorceress`, `Warzealot`, `Gorynych`, `Dracolich`
 * H3 Data patches - WoG Improvements to original Heroes III assets.
 * Map decorations - WoG Improvements to original Heroes III assets.
 * WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
@@ -41,18 +41,18 @@ From WoG only a small part is used:
 * Disabled all variations of Treasure chest. (only the green Treasure Chest added)  
 * Removed small prison. (HotA 1.7 version will be used)  
 * Reverted subpar Shrine Of Magic Level 3 graphics changes.  
-* Disabled werewolves and their dwelling, because they exist also in ToW mod.  
+* Disabled `Werewolves` and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
 From ToW only new creatures are used:  
 * **Alternative Creatures** (1 new alternative creature for each SoD faction)  
-* New neutral creatures **Mermaid**, **Ghost**, **Dread Skipper**
+* New neutral creatures `Mermaid`, `Ghost`, `Dread Skipper`
 
 # Heavenly Forge
 For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)  
 Various balance changes were applied to this mod:  
 * Creature stats were rebalanced for almost all creatures (values are similar to PVP mod)  
-* Hero starting armies are now: 15-25 Grunts, 5-7 Cyber Dead, 3-4 Pyros		
+* Hero starting armies are now: 15-25 `Grunts`, 5-7 `Cyber Dead`, 3-4 `Pyros`		
 
 # Miscellaneous changes to SoD  
 For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/Miscellaneous-SoD-changes)  
