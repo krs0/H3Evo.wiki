@@ -36,4 +36,23 @@ Death Ripple
 | **Bonus**            | **Effect**                                                   |
 |----------------------|--------------------------------------------------------------|
 | Lingering Plague     | Increases Plague Tent's debuff power by +2                   |
-| More Plague          | Adds 3 more casts to the Plague Tent                         |
+| More Plague          | Adds 3 more casts to the Plague Tent                         |  
+
+## ![Ancient_Lamp](https://github.com/user-attachments/assets/c3a73429-714e-4010-904f-4478ccb5ceaf) **Cursed Lamp**  
+
+`Cursed Lamp`, allows you to recruit 1-3 Efreet Sultans upon visiting (one-time use).
+
+Rewards:
+| **Number of Efreet Sultans** | **Gold Cost** | **Appearance Chance** |
+|-------------------------------|----------------|------------------------|
+| 1 Efreet Sultan               | 1,100          | 33%                    |
+| 2 Efreet Sultans              | 2,200          | 33-66%                 |
+| 3 Efreet Sultans              | 3,300          | 66-100%                |  
+
+Terrain Restrictions: Can only appear on lava terrain.  
+
+## ![Ancient_Lamp](https://github.com/user-attachments/assets/c3a73429-714e-4010-904f-4478ccb5ceaf) **Mirage Lamp**  
+
+`Mirage Lamp` will have a 50%/50% chance of being either an `Ancient Lamp` (rewarding Master Genies) or `Cursed Lamp` (rewarding Efreet Sultans)  
+
+Terrain Restrictions: Can only appear on sand terrain.  
