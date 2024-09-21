@@ -44,6 +44,7 @@ From WoG only a small part is used:
 * Disabled `Werewolves` and their dwelling, because they exist also in ToW mod.  
 
 # Tides of War (ToW)
+For information about the mod you can visit this page [here](https://heroes3wog.net/the-tides-of-war-download-vcmi/)  
 From ToW only new creatures are used:  
 * **Alternative Creatures** (1 new alternative creature for each SoD faction)  
 * New neutral creatures `Mermaid`, `Ghost`, `Dread Skipper`
