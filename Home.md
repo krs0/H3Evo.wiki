@@ -60,9 +60,8 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 ## Artifact changes:
 * New artifact `Cursed Lamp` found on lava, gives Efreet
 * New artifact `Mirage Lamp` found on sand, gives Efreet of Genies  
-
-`Boots of Speed` - Changed class from Minor to Major
-`Pendant Of Second Sight` - Changed class from Major to Minor
+* `Boots of Speed` - Changed class from Minor to Major  
+* `Pendant Of Second Sight` - Changed class from Major to Minor
 
 ## Faction Changes
 ### Inferno
