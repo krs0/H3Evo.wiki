@@ -29,20 +29,6 @@ WIP - this is from WoG....
 | **Cost**              | 240 gold                                                                                                                                                            |
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Can cast Sorrow**: Casts the Sorrow spell before attacking, reducing enemy morale by 20%. <br> - **Spell Power**: Sorrow spell has a power of 3. <br> - **Sorrow Duration**: The Sorrow spell lasts for 5 turns. |
 
-**Demilich**
-
-| **Stats**             |                                                                                                                                                                     |
-|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 6                                                                                                                                                                   |
-| **Attack Skill**      | 15                                                                                                                                                                  |
-| **Defense Skill**     | 11                                                                                                                                                                  |
-| **Shots**             | N/A                                                                                                                                                                 |
-| **Damage**            | 15-20                                                                                                                                                               |
-| **Health**            | 75                                                                                                                                                                  |
-| **Speed**             | 11                                                                                                                                                                  |
-| **Cost**              | 1000 gold                                                                                                                                                           |
-| **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon. <br> - **Flying**: Can fly over obstacles. <br> - **Destruction**: 10% of the enemy stack is destroyed after an attack. |
-
 
 **Mermaid**
 
