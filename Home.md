@@ -54,7 +54,10 @@ Various balance changes were applied to this mod:
 * Creature stats were rebalanced for almost all creatures (values are similar to PVP mod)  
 * Hero starting armies are now: 15-25 Grunts, 5-7 Cyber Dead, 3-4 Pyros		
 
-Plague tent added to Necropolis instead of the first Aid tent. It casts only plague (unlike Andruids version that casts poison as well). Hero Bubonic with specialty Plague Tent
+# Miscellaneous changes to SoD
+* Plague Tent and plague tent hero specialist added to Necropolis (Depends on Andruids original mod)
+> Plague tent added to Necropolis instead of the first Aid tent. It casts plague.  
+> Hero Bubonic with specialty Plague Tent
 
-New artifact Cursed Lamp found on lava, gives Efreet
-New artifact Mirage Lamp found on sand, gives Efreet of Genies
+* New artifact Cursed Lamp found on lava, gives Efreet
+* New artifact Mirage Lamp found on sand, gives Efreet of Genies
