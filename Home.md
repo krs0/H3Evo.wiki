@@ -9,7 +9,7 @@ Heavenly Forge: A new fan made faction, adding a fresh layer of strategy and con
 Additional Mods and Changes: Various smaller mods and tweaks have been integrated where appropriate to improve or diversify gameplay.
 
 
-# SoD + HotA
+# HotA
 For detailed information on the Horn of the Abyss mod, you can visit the official page [here](https://h3hota.com/) or this [wiki ](https://heroes.thelazy.net//index.php/Main_Page)
 
 ## Notable missing HotA features from VCMI  
