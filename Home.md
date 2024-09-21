@@ -50,7 +50,9 @@ From ToW only new creatures are used:
 
 # Heavenly Forge
 For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)  
-Various balance changes were applied to this mod.
+Various balance changes were applied to this mod:  
+* Creature stats were rebalanced for almost all creatures (values are similar to PVP mod)  
+* Hero starting armies are now: 15-25 Grunts, 5-7 Cyber Dead, 3-4 Pyros		
 
 Plague tent added to Necropolis instead of the first Aid tent. It casts only plague (unlike Andruids version that casts poison as well). Hero Bubonic with specialty Plague Tent
 
