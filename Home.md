@@ -22,7 +22,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > `WoodWarehouse` and `OreWarehouse` will give 7-14 of the respective resource  
 > `CrystalWarehouse`, `GemsWarehouse`, `SulfurWarehouse` and `MercuryWarehouse` will give 5-9 of the respective resource  
 * `Experimental Shop` rewards `Drake Golems` instead of `Giants`  
-* `Ancient Lamp` appears now only on _snow_ terrain. On _sand_ terrain it is replaced by `Mirage Lamp` (rewards randomly `Master Genies` or `Efreet Sultans`. See `Mirage Lamp` for more details) 
+* `Ancient Lamp` appears now only on _snow_ terrain. On _sand_ terrain it is replaced by `Mirage Lamp` (rewards randomly _Master Genies_ or _Efreet Sultans_. See `Mirage Lamp` for more details) 
 * `Dimension door` (DD) balance changes
 > DD can be used 1x per day, exception being 2x per day for XL+U or bigger maps (41472 tiles) or if hero has expert air magic  
 > DD doesn't work into tiles under Fog of War (unlike H3) 
