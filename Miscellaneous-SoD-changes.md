@@ -1,5 +1,4 @@
-## 
-![plagueTentIconLarge](https://github.com/user-attachments/assets/4c8b3333-440a-484f-8a7f-bb8f1c70731f)  **Plague Tent**
+## ![plagueTentIconLarge](https://github.com/user-attachments/assets/4c8b3333-440a-484f-8a7f-bb8f1c70731f)  **Plague Tent**
 
 | **Stats**             |                                                                                                  |
 |-----------------------|--------------------------------------------------------------------------------------------------|
@@ -13,8 +12,7 @@
 | **AI Value**          | 2500                                                                                             |
 | **Special Abilities** | - **Plague Casting**: Casts the Plague spell (70% effectiveness).<br> - **Poison Casting**: Casts Poison spell (30% effectiveness).<br> - **Plague Duration**: Lasts for 3 turns.<br> - **No Attacking**: The tent cannot attack directly.<br> - **Siege Weapon**: Functions as a siege weapon.<br> - **Casts**: Can cast 12 spells in total. |  
 
-## 
-![BubonicLarge](https://github.com/user-attachments/assets/5f4abc1b-b15a-4ed8-a1c6-5387d897132b)  **Hero: Bubonic**
+## ![BubonicLarge](https://github.com/user-attachments/assets/5f4abc1b-b15a-4ed8-a1c6-5387d897132b)  **Hero: Bubonic**
 
 **Hero Class**: Necromancer  
 **Biography**:  Even alive, Doctor Bubonic was well aware that the difference between a potent remedy and deadly toxin lied simply in the dose. He crossed this threshold long ago and now, instead of curing people, he spreads his vicious diseases to further experiment on the victims' corpses.  
