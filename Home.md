@@ -66,7 +66,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 ## Faction Changes
 ### Inferno
-* Added penalty to Lava terrain: now penalty is 125% instead of no penalty (100%)
+* Added penalty to Lava terrain: new penalty is 125% instead of no penalty (100%)
 * `Castle Gate` building cost reduced from 10,000 Gold to 5000 Gold  
 >   | Old Cost                    | New Cost                  |
 >   |-----------------------------|---------------------------|
