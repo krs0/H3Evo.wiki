@@ -54,7 +54,8 @@ Various balance changes were applied to this mod:
 * Creature stats were rebalanced for almost all creatures (values are similar to PVP mod)  
 * Hero starting armies are now: 15-25 Grunts, 5-7 Cyber Dead, 3-4 Pyros		
 
-# Miscellaneous changes to SoD
+# Miscellaneous changes to SoD  
+For information about the changes see [here](https://github.com/krs0/H3Evo/wiki/Miscellaneous-SoD-changes)  
 * Plague Tent and plague tent hero specialist added to Necropolis (Depends on Andruids original mod)
 > Plague tent added to Necropolis instead of the first Aid tent. It casts plague.  
 > Hero Bubonic with specialty Plague Tent
