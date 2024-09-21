@@ -47,7 +47,7 @@ From WoG only a small part is used:
 For information about the mod you can visit this page [here](https://heroes3wog.net/the-tides-of-war-download-vcmi/)  
 From ToW only new creatures are used:  
 * **Alternative Creatures** (1 new alternative creature for each SoD faction)  
-* New neutral creatures `Mermaid`, `Ghost`, `Dread Skipper`
+* New neutral creatures `Mermaid`, `Ghost`, `Dread Skipper`. More details [here](https://github.com/krs0/H3Evo/wiki/ToW-Neutral-Creatures)
 
 # Heavenly Forge
 For information about the mod you can visit the mods page [here](https://vcmi.eu/Mod%20Repository/Town/Heavenly%20Forge%202000/)  
