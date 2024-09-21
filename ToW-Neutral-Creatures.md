@@ -27,7 +27,8 @@
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Can cast Sorrow**: Casts the Sorrow spell before attacking, reducing enemy morale by 20%. <br> - **Spell Power**: Sorrow spell has a power of 3. <br> - **Sorrow Duration**: The Sorrow spell lasts for 5 turns. |
 
 
-![image](https://github.com/user-attachments/assets/babe8b5e-a172-4860-ac9d-46f4a6e14d49)  **Mermaid**
+![image](https://github.com/user-attachments/assets/babe8b5e-a172-4860-ac9d-46f4a6e14d49)  **Mermaid** Recruited from Coral Reef 
+![image](https://github.com/user-attachments/assets/4eaae628-b446-48cb-8a86-851761db06b0)
 
 | **Stats**             |                                                                                                                                                                      |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
