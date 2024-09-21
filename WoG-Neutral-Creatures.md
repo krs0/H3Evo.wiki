@@ -1,5 +1,3 @@
-New neutral creatures:
-
 ![CPrL173M](https://github.com/user-attachments/assets/61c73bdd-058e-45ea-b655-4598ef8f97ce) **Santa Gremlin** 
 recruited from **Snowman** ![Zsgdw001](https://github.com/user-attachments/assets/beb2c7fd-6ad8-468a-b1f8-06e8b0d2aaa0)
 
