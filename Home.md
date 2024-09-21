@@ -66,7 +66,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 ## Faction Changes
 ### Inferno
-Castle Gate building cost reduced from 10,000 Gold to 5000 Gold  
+* `Castle Gate` building cost reduced from 10,000 Gold to 5000 Gold  
 >   | Old Cost                    | New Cost                  |
 >   |-----------------------------|---------------------------|
 >   | 10,000 Gold, 5 Wood, 5 Ore  | 5,000 Gold, 5 Wood, 5 Ore |  
