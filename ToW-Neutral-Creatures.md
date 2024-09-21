@@ -1,7 +1,4 @@
-
-WIP - this is from WoG....
-
-![CPrL159G](https://github.com/user-attachments/assets/dc3efd59-b880-4573-989f-8ed24b4aaae6)  **Ghost**
+![image](https://github.com/user-attachments/assets/8ede5026-3ef1-459e-98cd-17f6a466d552)  **Ghost**
 
 | **Stats**             |                                                                                                                                                                       |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -15,7 +12,7 @@ WIP - this is from WoG....
 | **Cost**              | 600 gold                                                                                                                                                              |
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells and immune to certain effects. <br> - **Flying**: Can fly over obstacles. <br> - **Soul Steal**: Steals souls in battle. <br> - **Spell Immunity**: Gains immunity to the Slow spell at higher levels. <br> - **Spell After Attack**: Can cast Sorrow after an attack. |
 
-**Dread Skipper**
+![image](https://github.com/user-attachments/assets/82da3fbc-c161-4c22-9013-66e6e177d2f5)  **Dread Skipper**
 
 | **Stats**             |                                                                                                                                                                     |
 |-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -30,7 +27,7 @@ WIP - this is from WoG....
 | **Special Abilities** | - **Undead**: Unaffected by Mind Spells, immune to Poison, Resurrection, Fear, Aging, Disease, Death Stare, Life Drain, Death Cloud splash damage, and Raise Demon <br> - **Can cast Sorrow**: Casts the Sorrow spell before attacking, reducing enemy morale by 20%. <br> - **Spell Power**: Sorrow spell has a power of 3. <br> - **Sorrow Duration**: The Sorrow spell lasts for 5 turns. |
 
 
-**Mermaid**
+![image](https://github.com/user-attachments/assets/babe8b5e-a172-4860-ac9d-46f4a6e14d49)  **Mermaid**
 
 | **Stats**             |                                                                                                                                                                      |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
