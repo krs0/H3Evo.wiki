@@ -2,7 +2,7 @@
 * [Home][home]
 * [SoD Changes][SoDChanges]
 * [ToW Alternate Creatures][ToWAlternateCreatures]
-    - [Level 2][ToWCastleAlternateCreatures]
+    - [Castle][ToWCastleAlternateCreatures]
 
 [home]: https://github.com/myproject/wiki/Home
 [SoDChanges]: https://github.com/krs0/H3Evo/wiki/SoD-Changes
