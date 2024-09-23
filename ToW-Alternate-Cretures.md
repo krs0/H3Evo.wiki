@@ -1,6 +1,6 @@
 
 # Castle
-`Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` or `Paladins`  
+`Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` and `Paladins`  
 
 <img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=75% height=75%>  
 
@@ -34,7 +34,7 @@
 | **Special Abilities** | - **Casts (2)**: Can cast spells twice in battle. <br> - **Casts Prayer**: Hero casts Prayer spell at the start of battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 50% bonus to Destroy Undead spell power. |  
 
 # Rampart
-`Treehouse` can be built instead of `Enchanted Spring`. This will allow recruiting of `Dryads` or `Oak Dryads`  
+`Treehouse` can be built instead of `Enchanted Spring`. This will allow recruiting of `Dryads` and `Oak Dryads`  
 
 <img src="https://github.com/user-attachments/assets/866b9d69-8f1b-4317-b0a4-0cc039ab9c59" width=75% height=75%>  
 
@@ -67,7 +67,7 @@
 | **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 200 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |
 
 # Tower
-`Dragon Factory` can be built instead of `Cloud Temple`. This will allow recruiting of `Drake Golems` or `Dragon Golems`  
+`Dragon Factory` can be built instead of `Cloud Temple`. This will allow recruiting of `Drake Golems` and `Dragon Golems`  
 
 <img src="https://github.com/user-attachments/assets/8d77f179-f70d-452a-ada8-b28d318b6eda" width=75% height=75%>  
 
@@ -85,7 +85,6 @@
 | **Growth**            | 1 per week                                                                                                                                           |
 | **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 20% resistance to magic.                                                        |
 
-
 ## ![image](https://github.com/user-attachments/assets/90b5c922-2333-4518-b5d4-136e04eb95da)  **Dragon Golem**
 
 | **Stats**             |                                                                                                                                                        |
@@ -98,7 +97,42 @@
 | **Speed**             | 15                                                                                                                                                     |
 | **Cost**              | 4000 gold, 2 ore                                                                                                                                     |
 | **Growth**            | 1 per week                                                                                                                                           |
-| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 40% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |
+| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 40% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |  
+
+# Inferno
+`Lust Chambers` can be built instead of `Daemon Gate`. This will allow recruiting of `Lilims` and `Succubi`  
+
+<img src="https://github.com/user-attachments/assets/146ee21b-99b5-47d5-a4c2-996676333593" width=75% height=75%>  
+
+# ![image](https://github.com/user-attachments/assets/bc4d2610-7a4c-437a-a04c-5539e2fd3d47)  **Lilim**
+
+| **Stats**             |                                                                                                                                                                            |
+|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                      |
+| **Attack Skill**      | 12                                                                                                                                                                     |
+| **Defense Skill**     | 9                                                                                                                                                                      |
+| **Damage**            | 5-10                                                                                                                                                                   |
+| **Health**            | 30                                                                                                                                                                     |
+| **Speed**             | 11                                                                                                                                                                     |
+| **Cost**              | 400 gold                                                                                                                                                               |
+| **Growth**            | 4 per week                                                                                                                                                             |
+| **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Ranged Retaliation**: Can retaliate against ranged attacks.<br> - **Blocks Ranged Retaliation**: Prevents retaliation from ranged attackers.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |  
+
+# ![image](https://github.com/user-attachments/assets/d3e068ae-822b-43a4-9644-342432713793)  **Succubus**
+
+| **Stats**             |                                                                                                                                                                            |
+|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                      |
+| **Attack Skill**      | 12                                                                                                                                                                     |
+| **Defense Skill**     | 7                                                                                                                                                                      |
+| **Damage**            | 5-8                                                                                                                                                                    |
+| **Health**            | 25                                                                                                                                                                     |
+| **Speed**             | 7                                                                                                                                                                      |
+| **Cost**              | 275 gold                                                                                                                                                               |
+| **Growth**            | 4 per week                                                                                                                                                             |
+| **Upgrades**          | Lilim                                                                                                                                                                   |
+| **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |
+
 
 ## ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
@@ -184,34 +218,7 @@
 | **Growth**            | 3 per week                                                                                                                                                             |
 | **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Slow* after shooting. |  
 
-# ![image](https://github.com/user-attachments/assets/bc4d2610-7a4c-437a-a04c-5539e2fd3d47)  **Lilim**
 
-| **Stats**             |                                                                                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                      |
-| **Attack Skill**      | 12                                                                                                                                                                     |
-| **Defense Skill**     | 9                                                                                                                                                                      |
-| **Damage**            | 5-10                                                                                                                                                                   |
-| **Health**            | 30                                                                                                                                                                     |
-| **Speed**             | 11                                                                                                                                                                     |
-| **Cost**              | 400 gold                                                                                                                                                               |
-| **Growth**            | 4 per week                                                                                                                                                             |
-| **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Ranged Retaliation**: Can retaliate against ranged attacks.<br> - **Blocks Ranged Retaliation**: Prevents retaliation from ranged attackers.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |  
-
-# ![image](https://github.com/user-attachments/assets/d3e068ae-822b-43a4-9644-342432713793)  **Succubus**
-
-| **Stats**             |                                                                                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                      |
-| **Attack Skill**      | 12                                                                                                                                                                     |
-| **Defense Skill**     | 7                                                                                                                                                                      |
-| **Damage**            | 5-8                                                                                                                                                                    |
-| **Health**            | 25                                                                                                                                                                     |
-| **Speed**             | 7                                                                                                                                                                      |
-| **Cost**              | 275 gold                                                                                                                                                               |
-| **Growth**            | 4 per week                                                                                                                                                             |
-| **Upgrades**          | Lilim                                                                                                                                                                   |
-| **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |
 
 # ![image](https://github.com/user-attachments/assets/5ca15289-ee22-40a3-9b81-53597b07cd44)  **Werewolf**
 
