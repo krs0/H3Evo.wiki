@@ -1,9 +1,9 @@
 # H3Evo Wiki
 * [Home][home]
-* [Technical documentation][techdocs]
+* [SoD Changes][SoDChanges]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[SoDChanges]: https://github.com/krs0/H3Evo/wiki/SoD-Changes
 [usermanual]: https://github.com/myproject/wiki/User-manual
 https://github.com/krs0/H3Evo/wiki
