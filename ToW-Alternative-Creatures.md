@@ -1,17 +1,9 @@
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Castle
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Rampart
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Tower
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Inferno
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Necropolis
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Dungeon
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Stronghold
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Fortress
-
-https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Conflux
+* [Castle](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Castle)
+* [Rampart](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Rampart)
+* [Tower](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Tower)
+* [Inferno](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Inferno)
+* [Necropolis](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Necropolis)
+* [Dungeon](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Dungeon)
+* [Stronghold](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Stronghold)
+* [Fortress](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Fortress)
+* [Conflux](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures-%E2%80%90-Conflux)
