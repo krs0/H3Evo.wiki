@@ -186,6 +186,58 @@
 | **Growth**            | 3 per week                                                                                                                                                                        |
 | **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 160). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 5 Spells** |  
 
+## ![image](https://github.com/user-attachments/assets/0cc3fcff-5798-4441-adcf-02821b3d2a9b)  **Illithid**
+
+| **Stats**             |                                                                                                                                                                                   |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                                 |
+| **Attack Skill**      | 14                                                                                                                                                                                |
+| **Defense Skill**     | 9                                                                                                                                                                                 |
+| **Damage**            | 11-16                                                                                                                                                                             |
+| **Health**            | 30                                                                                                                                                                                |
+| **Speed**             | 5                                                                                                                                                                                 |
+| **Cost**              | 450 gold                                                                                                                                                                          |
+| **Growth**            | 3 per week                                                                                                                                                                        |
+| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 80). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 3 Spells**       |  
+
+# Stronghold
+`Ziggurat` can be built instead of `Cyclops Cave`. This will allow recruiting of `Couatls` and `Quetzalcouatls`  
+
+<img src="https://github.com/user-attachments/assets/4db4a99c-600d-4f8e-95aa-adfa609e4671" width=75% height=75%>  
+
+## ![image](https://github.com/user-attachments/assets/3017da78-79fa-4f7a-8ec8-b54491a8aa4b)  **Couatl**
+
+| **Stats**             |                                                                                                                                                                           |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 6                                                                                                                                                                     |
+| **Attack Skill**      | 16                                                                                                                                                                     |
+| **Defense Skill**     | 11                                                                                                                                                                     |
+| **Damage**            | 12-18                                                                                                                                                                  |
+| **Health**            | 75                                                                                                                                                                     |
+| **Speed**             | 10                                                                                                                                                                     |
+| **Cost**              | 750 gold                                                                                                                                                               |
+| **Growth**            | 2 per week                                                                                                                                                             |
+| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Level Spell Immunity**: Gains immunity to certain spells as it levels up.                                          |
+
+## ![image](https://github.com/user-attachments/assets/230a9195-6582-491f-b0a6-88ebd349b944)  **Quetzalcouatl**
+
+| **Stats**             |                                                                                                                                                                           |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 6                                                                                                                                                                     |
+| **Attack Skill**      | 18                                                                                                                                                                     |
+| **Defense Skill**     | 11                                                                                                                                                                     |
+| **Damage**            | 18-24                                                                                                                                                                  |
+| **Health**            | 85                                                                                                                                                                     |
+| **Speed**             | 14                                                                                                                                                                     |
+| **Cost**              | 950 gold                                                                                                                                                               |
+| **Growth**            | 2 per week                                                                                                                                                             |
+| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Spell Immunities**: Immune to Stone Gaze, Poison, Bind, Disease, Paralyze, Age, Death Cloud, Thunderbolt, Dispel Helpful, Death Stare, Acid Breath, and Acid Breath Damage. |  
+
+# Fortress
+`Swamp Hut` can be built instead of `Gorgon Lair`. This will allow recruiting of `Troll Hags` and `Troll Witches`  
+
+<img src="https://github.com/user-attachments/assets/2f814fe8-11ff-4772-a04f-90383e903972" width=75% height=75%> 
+
 ## ![image](https://github.com/user-attachments/assets/15041a89-5c3a-4510-bd1b-1c4b8430caf2)  **Troll Hag**
 
 | **Stats**             |                                                                                                                                                                                   |
@@ -198,7 +250,21 @@
 | **Speed**             | 6                                                                                                                                                                                 |
 | **Cost**              | 550 gold                                                                                                                                                                          |
 | **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Distance Penalty**: No accuracy loss when shooting from afar. |
+| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Distance Penalty**: No accuracy loss when shooting from afar. |  
+
+## ![image](https://github.com/user-attachments/assets/8e3fdbdd-0c48-4056-8eb6-316473d863e4)  **Troll Witch**
+
+| **Stats**             |                                                                                                                                                                            |
+|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                      |
+| **Attack Skill**      | 14                                                                                                                                                                     |
+| **Defense Skill**     | 14                                                                                                                                                                     |
+| **Damage**            | 12-14                                                                                                                                                                  |
+| **Health**            | 45                                                                                                                                                                     |
+| **Speed**             | 7                                                                                                                                                                      |
+| **Cost**              | 600 gold                                                                                                                                                               |
+| **Growth**            | 3 per week                                                                                                                                                             |
+| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Reg
 
 ## ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
@@ -228,67 +294,16 @@
 | **Growth**            | 6 per week                                                                                                                                                          |
 | **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Casts Bloodlust**: Can cast Bloodlust twice. <br> - **Double Week Growth**: Double growth during double weeks. |  
 
-# ![image](https://github.com/user-attachments/assets/0cc3fcff-5798-4441-adcf-02821b3d2a9b)  **Illithid**
-
-| **Stats**             |                                                                                                                                                                                   |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                                                                                                 |
-| **Attack Skill**      | 14                                                                                                                                                                                |
-| **Defense Skill**     | 9                                                                                                                                                                                 |
-| **Damage**            | 11-16                                                                                                                                                                             |
-| **Health**            | 30                                                                                                                                                                                |
-| **Speed**             | 5                                                                                                                                                                                 |
-| **Cost**              | 450 gold                                                                                                                                                                          |
-| **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 80). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 3 Spells**       |
 
 
 
-# ![image](https://github.com/user-attachments/assets/8e3fdbdd-0c48-4056-8eb6-316473d863e4)  **Troll Witch**
 
-| **Stats**             |                                                                                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                                                                                      |
-| **Attack Skill**      | 14                                                                                                                                                                     |
-| **Defense Skill**     | 14                                                                                                                                                                     |
-| **Damage**            | 12-14                                                                                                                                                                  |
-| **Health**            | 45                                                                                                                                                                     |
-| **Speed**             | 7                                                                                                                                                                      |
-| **Cost**              | 600 gold                                                                                                                                                               |
-| **Growth**            | 3 per week                                                                                                                                                             |
-| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Slow* after shooting. |  
+ains 15 hit points per turn.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Slow* after shooting. |  
 
 
 
 
 
-# ![image](https://github.com/user-attachments/assets/3017da78-79fa-4f7a-8ec8-b54491a8aa4b)  **Couatl**
-
-| **Stats**             |                                                                                                                                                                           |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 6                                                                                                                                                                     |
-| **Attack Skill**      | 16                                                                                                                                                                     |
-| **Defense Skill**     | 11                                                                                                                                                                     |
-| **Damage**            | 12-18                                                                                                                                                                  |
-| **Health**            | 75                                                                                                                                                                     |
-| **Speed**             | 10                                                                                                                                                                     |
-| **Cost**              | 750 gold                                                                                                                                                               |
-| **Growth**            | 2 per week                                                                                                                                                             |
-| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Level Spell Immunity**: Gains immunity to certain spells as it levels up.                                          |
-
-# ![image](https://github.com/user-attachments/assets/230a9195-6582-491f-b0a6-88ebd349b944)  **Quetzalcouatl**
-
-| **Stats**             |                                                                                                                                                                           |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 6                                                                                                                                                                     |
-| **Attack Skill**      | 18                                                                                                                                                                     |
-| **Defense Skill**     | 11                                                                                                                                                                     |
-| **Damage**            | 18-24                                                                                                                                                                  |
-| **Health**            | 85                                                                                                                                                                     |
-| **Speed**             | 14                                                                                                                                                                     |
-| **Cost**              | 950 gold                                                                                                                                                               |
-| **Growth**            | 2 per week                                                                                                                                                             |
-| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Spell Immunities**: Immune to Stone Gaze, Poison, Bind, Disease, Paralyze, Age, Death Cloud, Thunderbolt, Dispel Helpful, Death Stare, Acid Breath, and Acid Breath Damage. |  
 
 
 
