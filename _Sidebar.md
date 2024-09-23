@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/myproject/wiki/Home)
 * [SoD Changes](https://github.com/krs0/H3Evo/wiki/SoD-Changes)
-* [ToW Alternate Creatures](https://github.com/krs0/H3Evo/wiki/ToW-Alternate-Creatures)
+* [ToW Alternative Creatures](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures)
     * [Castle](https://github.com/krs0/H3Evo/wiki/ToW-Castle-Alternative-Creatures)
 
 ---
