@@ -2,7 +2,7 @@
 # Castle
 `Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` or `Paladins`  
 
-<img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=50% height=50%>  
+<img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=75% height=75%>  
 
 ## ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
 
@@ -36,7 +36,7 @@
 # Rampart
 `Treehouse` can be built instead of `Enchanted Spring`. This will allow recruiting of `Dryads` or `Oak Dryads`  
 
-<img src="https://github.com/user-attachments/assets/866b9d69-8f1b-4317-b0a4-0cc039ab9c59" width=50% height=50%>  
+<img src="https://github.com/user-attachments/assets/866b9d69-8f1b-4317-b0a4-0cc039ab9c59" width=75% height=75%>  
 
 # ![image](https://github.com/user-attachments/assets/9c2d2215-8cc7-40d7-b053-cbf7b296859f)  **Dryad**
 
