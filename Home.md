@@ -56,7 +56,7 @@ Various balance changes were applied to this mod:
 * Hero starting armies are now: 15-25 `Grunts`, 5-7 `Cyber Dead`, 3-4 `Pyros`		
 
 # SoD Miscellaneous Changes   
-For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/Miscellaneous-SoD-changes)  
+For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/SoD-New-Objects)  
 
 ## Artifact changes:
 * New artifact `Cursed Lamp` found on lava, gives Efreet
