@@ -104,7 +104,7 @@
 
 <img src="https://github.com/user-attachments/assets/146ee21b-99b5-47d5-a4c2-996676333593" width=75% height=75%>  
 
-# ![image](https://github.com/user-attachments/assets/bc4d2610-7a4c-437a-a04c-5539e2fd3d47)  **Lilim**
+## ![image](https://github.com/user-attachments/assets/bc4d2610-7a4c-437a-a04c-5539e2fd3d47)  **Lilim**
 
 | **Stats**             |                                                                                                                                                                            |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -118,7 +118,7 @@
 | **Growth**            | 4 per week                                                                                                                                                             |
 | **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Ranged Retaliation**: Can retaliate against ranged attacks.<br> - **Blocks Ranged Retaliation**: Prevents retaliation from ranged attackers.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |  
 
-# ![image](https://github.com/user-attachments/assets/d3e068ae-822b-43a4-9644-342432713793)  **Succubus**
+## ![image](https://github.com/user-attachments/assets/d3e068ae-822b-43a4-9644-342432713793)  **Succubus**
 
 | **Stats**             |                                                                                                                                                                            |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -133,6 +133,72 @@
 | **Upgrades**          | Lilim                                                                                                                                                                   |
 | **Special Abilities** | - **Shooter**: Ranged attack capability.<br> - **Can Fly**: Can move over obstacles.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Hate Spike* after attacking. |
 
+# Necropolis
+`Wolf Cave` can be built instead of `Estate`. This will allow recruiting of `Werewolves` and `Dire Werewolves`  
+
+<img src="https://github.com/user-attachments/assets/35c2e57c-bd98-4a0a-bca2-7034dc32b260" width=75% height=75%> 
+
+## ![image](https://github.com/user-attachments/assets/5ca15289-ee22-40a3-9b81-53597b07cd44)  **Werewolf**
+
+| **Stats**             |                                                                                                                                                                            |
+|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                      |
+| **Attack Skill**      | 11                                                                                                                                                                     |
+| **Defense Skill**     | 9                                                                                                                                                                      |
+| **Damage**            | 6-11                                                                                                                                                                   |
+| **Health**            | 30                                                                                                                                                                     |
+| **Speed**             | 5                                                                                                                                                                      |
+| **Cost**              | 275 gold                                                                                                                                                               |
+| **Growth**            | 5 per week                                                                                                                                                             |
+| **Upgrades**          | Dire Werewolf                                                                                                                                                          |
+| **Special Abilities** | - **Undead**: Functions as an undead creature.<br> - **General Damage Reduction**: 20% reduction against melee damage.                                                                                 |
+
+## ![image](https://github.com/user-attachments/assets/e1a88182-f631-40d4-8c07-eccad44d7301)  **Dire Werewolf**
+
+| **Stats**             |                                                                                                                                                                            |
+|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                      |
+| **Attack Skill**      | 11                                                                                                                                                                     |
+| **Defense Skill**     | 10                                                                                                                                                                     |
+| **Damage**            | 6-11                                                                                                                                                                   |
+| **Health**            | 30                                                                                                                                                                     |
+| **Speed**             | 7                                                                                                                                                                      |
+| **Cost**              | 350 gold                                                                                                                                                               |
+| **Growth**            | 5 per week                                                                                                                                                             |
+| **Special Abilities** | - **Undead**: Functions as an undead creature.<br> - **General Damage Reduction**: 20% reduction against melee damage.<br> - **Attack Booster**: +3 attack power when enchanted. |  
+
+# Dungeon
+`Primeval Maw` can be built instead of `Labirinth`. This will allow recruiting of `Alhoons` and `Illithids`  
+
+<img src="https://github.com/user-attachments/assets/4a0e5912-4086-4642-83a0-a7a13cbeb4cb" width=75% height=75%>  
+
+## ![image](https://github.com/user-attachments/assets/5868b331-f590-415b-b08e-f735211f95a5)  **Alhoon**
+
+| **Stats**             |                                                                                                                                                                                   |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                                 |
+| **Attack Skill**      | 14                                                                                                                                                                                |
+| **Defense Skill**     | 9                                                                                                                                                                                 |
+| **Damage**            | 13-16                                                                                                                                                                             |
+| **Health**            | 30                                                                                                                                                                                |
+| **Speed**             | 6                                                                                                                                                                                 |
+| **Cost**              | 550 gold                                                                                                                                                                          |
+| **Growth**            | 3 per week                                                                                                                                                                        |
+| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 160). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 5 Spells** |  
+
+## ![image](https://github.com/user-attachments/assets/15041a89-5c3a-4510-bd1b-1c4b8430caf2)  **Troll Hag**
+
+| **Stats**             |                                                                                                                                                                                   |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                                 |
+| **Attack Skill**      | 12                                                                                                                                                                                |
+| **Defense Skill**     | 13                                                                                                                                                                                |
+| **Damage**            | 10-14                                                                                                                                                                             |
+| **Health**            | 45                                                                                                                                                                                |
+| **Speed**             | 6                                                                                                                                                                                 |
+| **Cost**              | 550 gold                                                                                                                                                                          |
+| **Growth**            | 3 per week                                                                                                                                                                        |
+| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Distance Penalty**: No accuracy loss when shooting from afar. |
 
 ## ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
@@ -176,33 +242,7 @@
 | **Growth**            | 3 per week                                                                                                                                                                        |
 | **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 80). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 3 Spells**       |
 
-# ![image](https://github.com/user-attachments/assets/5868b331-f590-415b-b08e-f735211f95a5)  **Alhoon**
 
-| **Stats**             |                                                                                                                                                                                   |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                                                                                                 |
-| **Attack Skill**      | 14                                                                                                                                                                                |
-| **Defense Skill**     | 9                                                                                                                                                                                 |
-| **Damage**            | 13-16                                                                                                                                                                             |
-| **Health**            | 30                                                                                                                                                                                |
-| **Speed**             | 6                                                                                                                                                                                 |
-| **Cost**              | 550 gold                                                                                                                                                                          |
-| **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 160). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br> - **Can Cast 5 Spells** |  
-
-# ![image](https://github.com/user-attachments/assets/15041a89-5c3a-4510-bd1b-1c4b8430caf2)  **Troll Hag**
-
-| **Stats**             |                                                                                                                                                                                   |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 5                                                                                                                                                                                 |
-| **Attack Skill**      | 12                                                                                                                                                                                |
-| **Defense Skill**     | 13                                                                                                                                                                                |
-| **Damage**            | 10-14                                                                                                                                                                             |
-| **Health**            | 45                                                                                                                                                                                |
-| **Speed**             | 6                                                                                                                                                                                 |
-| **Cost**              | 550 gold                                                                                                                                                                          |
-| **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Can Shoot**: Ranged attack capability.<br> - **Regeneration**: Regains 15 hit points per turn.<br> - **No Distance Penalty**: No accuracy loss when shooting from afar. |
 
 # ![image](https://github.com/user-attachments/assets/8e3fdbdd-0c48-4056-8eb6-316473d863e4)  **Troll Witch**
 
@@ -220,34 +260,7 @@
 
 
 
-# ![image](https://github.com/user-attachments/assets/5ca15289-ee22-40a3-9b81-53597b07cd44)  **Werewolf**
 
-| **Stats**             |                                                                                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                      |
-| **Attack Skill**      | 11                                                                                                                                                                     |
-| **Defense Skill**     | 9                                                                                                                                                                      |
-| **Damage**            | 6-11                                                                                                                                                                   |
-| **Health**            | 30                                                                                                                                                                     |
-| **Speed**             | 5                                                                                                                                                                      |
-| **Cost**              | 275 gold                                                                                                                                                               |
-| **Growth**            | 5 per week                                                                                                                                                             |
-| **Upgrades**          | Dire Werewolf                                                                                                                                                          |
-| **Special Abilities** | - **Undead**: Functions as an undead creature.<br> - **General Damage Reduction**: 20% reduction against melee damage.                                                                                 |
-
-# ![image](https://github.com/user-attachments/assets/e1a88182-f631-40d4-8c07-eccad44d7301)  **Dire Werewolf**
-
-| **Stats**             |                                                                                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                      |
-| **Attack Skill**      | 11                                                                                                                                                                     |
-| **Defense Skill**     | 10                                                                                                                                                                     |
-| **Damage**            | 6-11                                                                                                                                                                   |
-| **Health**            | 30                                                                                                                                                                     |
-| **Speed**             | 7                                                                                                                                                                      |
-| **Cost**              | 350 gold                                                                                                                                                               |
-| **Growth**            | 5 per week                                                                                                                                                             |
-| **Special Abilities** | - **Undead**: Functions as an undead creature.<br> - **General Damage Reduction**: 20% reduction against melee damage.<br> - **Attack Booster**: +3 attack power when enchanted. |
 
 # ![image](https://github.com/user-attachments/assets/3017da78-79fa-4f7a-8ec8-b54491a8aa4b)  **Couatl**
 
