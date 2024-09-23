@@ -19,7 +19,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 30% bonus to Destroy Undead spell power. |
 
 
-# ![image](https://github.com/user-attachments/assets/7ab5e64d-c4ba-4c4c-bb6a-4a21f2147c91)  **Paladin**
+## ![image](https://github.com/user-attachments/assets/7ab5e64d-c4ba-4c4c-bb6a-4a21f2147c91)  **Paladin**
 
 | **Stats**             |                                                                                                                                                                                                 |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -38,7 +38,7 @@
 
 <img src="https://github.com/user-attachments/assets/866b9d69-8f1b-4317-b0a4-0cc039ab9c59" width=75% height=75%>  
 
-# ![image](https://github.com/user-attachments/assets/9c2d2215-8cc7-40d7-b053-cbf7b296859f)  **Dryad**
+## ![image](https://github.com/user-attachments/assets/9c2d2215-8cc7-40d7-b053-cbf7b296859f)  **Dryad**
 
 | **Stats**             |                                                                                                                                                                           |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -52,7 +52,7 @@
 | **Growth**            | 4 per week                                                                                                                                                             |
 | **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 100 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |  
 
-# ![image](https://github.com/user-attachments/assets/1538127b-44e3-4e41-bda2-4ef8ab14af24)  **Oak Dryad**
+## ![image](https://github.com/user-attachments/assets/1538127b-44e3-4e41-bda2-4ef8ab14af24)  **Oak Dryad**
 
 | **Stats**             |                                                                                                                                                                           |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -66,9 +66,41 @@
 | **Growth**            | 4 per week                                                                                                                                                             |
 | **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 200 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |
 
+# Tower
+`Dragon Factory` can be built instead of `Cloud Temple`. This will allow recruiting of `Drake Golems` or `Dragon Golems`  
+
+<img src="https://github.com/user-attachments/assets/8d77f179-f70d-452a-ada8-b28d318b6eda" width=75% height=75%>  
+
+## ![image](https://github.com/user-attachments/assets/146d35be-5fc5-45db-b264-40e9a8cc8818)  **Drake Golem**
+
+| **Stats**             |                                                                                                                                                        |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 7                                                                                                                                                      |
+| **Attack Skill**      | 16                                                                                                                                                     |
+| **Defense Skill**     | 19                                                                                                                                                     |
+| **Damage**            | 40-50                                                                                                                                                  |
+| **Health**            | 200                                                                                                                                                    |
+| **Speed**             | 9                                                                                                                                                      |
+| **Cost**              | 2000 gold                                                                                                                                             |
+| **Growth**            | 1 per week                                                                                                                                           |
+| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 20% resistance to magic.                                                        |
 
 
-# ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
+## ![image](https://github.com/user-attachments/assets/90b5c922-2333-4518-b5d4-136e04eb95da)  **Dragon Golem**
+
+| **Stats**             |                                                                                                                                                        |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 7                                                                                                                                                      |
+| **Attack Skill**      | 18                                                                                                                                                     |
+| **Defense Skill**     | 25                                                                                                                                                     |
+| **Damage**            | 40-50                                                                                                                                                  |
+| **Health**            | 300                                                                                                                                                    |
+| **Speed**             | 15                                                                                                                                                     |
+| **Cost**              | 4000 gold, 2 ore                                                                                                                                     |
+| **Growth**            | 1 per week                                                                                                                                           |
+| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 40% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |
+
+## ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
 | **Stats**             |                                                                                                                                                   |
 |-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -238,34 +270,7 @@
 | **Growth**            | 2 per week                                                                                                                                                             |
 | **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Spell Immunities**: Immune to Stone Gaze, Poison, Bind, Disease, Paralyze, Age, Death Cloud, Thunderbolt, Dispel Helpful, Death Stare, Acid Breath, and Acid Breath Damage. |  
 
-# ![image](https://github.com/user-attachments/assets/146d35be-5fc5-45db-b264-40e9a8cc8818)  **Drake Golem**
 
-| **Stats**             |                                                                                                                                                        |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 7                                                                                                                                                      |
-| **Attack Skill**      | 16                                                                                                                                                     |
-| **Defense Skill**     | 19                                                                                                                                                     |
-| **Damage**            | 40-50                                                                                                                                                  |
-| **Health**            | 200                                                                                                                                                    |
-| **Speed**             | 9                                                                                                                                                      |
-| **Cost**              | 2000 gold                                                                                                                                             |
-| **Growth**            | 1 per week                                                                                                                                           |
-| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 20% resistance to magic.                                                        |
-
-
-# ![image](https://github.com/user-attachments/assets/90b5c922-2333-4518-b5d4-136e04eb95da)  **Dragon Golem**
-
-| **Stats**             |                                                                                                                                                        |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 7                                                                                                                                                      |
-| **Attack Skill**      | 18                                                                                                                                                     |
-| **Defense Skill**     | 25                                                                                                                                                     |
-| **Damage**            | 40-50                                                                                                                                                  |
-| **Health**            | 300                                                                                                                                                    |
-| **Speed**             | 15                                                                                                                                                     |
-| **Cost**              | 4000 gold, 2 ore                                                                                                                                     |
-| **Growth**            | 1 per week                                                                                                                                           |
-| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 40% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |
 
 
 
