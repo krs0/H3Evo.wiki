@@ -1,5 +1,10 @@
 
-# ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
+# Castle
+`Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` or `Paladins`  
+
+<img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=50% height=50%>  
+
+## ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
 
 | **Stats**             |                                                                                                                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -27,6 +32,41 @@
 | **Cost**              | 3,000 gold, 2 ore                                                                                                                                                                                |
 | **Growth**            | 2 per week                                                                                                                                                                                       |
 | **Special Abilities** | - **Casts (2)**: Can cast spells twice in battle. <br> - **Casts Prayer**: Hero casts Prayer spell at the start of battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 50% bonus to Destroy Undead spell power. |  
+
+# Rampart
+`Treehouse` can be built instead of `Enchanted Spring`. This will allow recruiting of `Dryads` or `Oak Dryads`  
+
+<img src="https://github.com/user-attachments/assets/866b9d69-8f1b-4317-b0a4-0cc039ab9c59" width=50% height=50%>  
+
+# ![image](https://github.com/user-attachments/assets/9c2d2215-8cc7-40d7-b053-cbf7b296859f)  **Dryad**
+
+| **Stats**             |                                                                                                                                                                           |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                     |
+| **Attack Skill**      | 8                                                                                                                                                                      |
+| **Defense Skill**     | 12                                                                                                                                                                     |
+| **Damage**            | 7-9                                                                                                                                                                    |
+| **Health**            | 35                                                                                                                                                                     |
+| **Speed**             | 6                                                                                                                                                                      |
+| **Cost**              | 300 gold                                                                                                                                                               |
+| **Growth**            | 4 per week                                                                                                                                                             |
+| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 100 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |  
+
+# ![image](https://github.com/user-attachments/assets/1538127b-44e3-4e41-bda2-4ef8ab14af24)  **Oak Dryad**
+
+| **Stats**             |                                                                                                                                                                           |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 4                                                                                                                                                                     |
+| **Attack Skill**      | 9                                                                                                                                                                      |
+| **Defense Skill**     | 13                                                                                                                                                                     |
+| **Damage**            | 8-9                                                                                                                                                                    |
+| **Health**            | 35                                                                                                                                                                     |
+| **Speed**             | 8                                                                                                                                                                      |
+| **Cost**              | 325 gold                                                                                                                                                               |
+| **Growth**            | 4 per week                                                                                                                                                             |
+| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 200 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |
+
+
 
 # ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
@@ -169,34 +209,6 @@
 | **Cost**              | 350 gold                                                                                                                                                               |
 | **Growth**            | 5 per week                                                                                                                                                             |
 | **Special Abilities** | - **Undead**: Functions as an undead creature.<br> - **General Damage Reduction**: 20% reduction against melee damage.<br> - **Attack Booster**: +3 attack power when enchanted. |
-
-# ![image](https://github.com/user-attachments/assets/9c2d2215-8cc7-40d7-b053-cbf7b296859f)  **Dryad**
-
-| **Stats**             |                                                                                                                                                                           |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                     |
-| **Attack Skill**      | 8                                                                                                                                                                      |
-| **Defense Skill**     | 12                                                                                                                                                                     |
-| **Damage**            | 7-9                                                                                                                                                                    |
-| **Health**            | 35                                                                                                                                                                     |
-| **Speed**             | 6                                                                                                                                                                      |
-| **Cost**              | 300 gold                                                                                                                                                               |
-| **Growth**            | 4 per week                                                                                                                                                             |
-| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 100 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |  
-
-# ![image](https://github.com/user-attachments/assets/1538127b-44e3-4e41-bda2-4ef8ab14af24)  **Oak Dryad**
-
-| **Stats**             |                                                                                                                                                                           |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Level**             | 4                                                                                                                                                                     |
-| **Attack Skill**      | 9                                                                                                                                                                      |
-| **Defense Skill**     | 13                                                                                                                                                                     |
-| **Damage**            | 8-9                                                                                                                                                                    |
-| **Health**            | 35                                                                                                                                                                     |
-| **Speed**             | 8                                                                                                                                                                      |
-| **Cost**              | 325 gold                                                                                                                                                               |
-| **Growth**            | 4 per week                                                                                                                                                             |
-| **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Block Attack**: 20% reduction in damage taken.<br> - **Help (Symbiosis)**: Can cast a symbiosis spell (3 uses).<br> - **Spell Power**: 200 power for symbiosis spell.<br> - **Spell Points**: 1 cast per battle. |
 
 # ![image](https://github.com/user-attachments/assets/3017da78-79fa-4f7a-8ec8-b54491a8aa4b)  **Couatl**
 
