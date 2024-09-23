@@ -1,9 +1,9 @@
 # H3Evo Wiki
 * [Home][home]
 * [SoD Changes][SoDChanges]
-* [User manual][usermanual]
+* [ToW Alternate Creatures][ToWAlternateCreatures]
 
 [home]: https://github.com/myproject/wiki/Home
 [SoDChanges]: https://github.com/krs0/H3Evo/wiki/SoD-Changes
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[ToWAlternateCreatures]: https://github.com/krs0/H3Evo/wiki/ToW-Alternate-Cretures
 https://github.com/krs0/H3Evo/wiki
