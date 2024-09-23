@@ -55,7 +55,7 @@ Various balance changes were applied to this mod:
 * Creature stats were rebalanced for almost all creatures (values are similar to PVP mod)  
 * Hero starting armies are now: 15-25 `Grunts`, 5-7 `Cyber Dead`, 3-4 `Pyros`		
 
-# Miscellaneous changes to SoD  
+# SoD Miscellaneous Changes   
 For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/Miscellaneous-SoD-changes)  
 
 ## Artifact changes:
