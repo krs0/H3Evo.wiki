@@ -1,11 +1,15 @@
 # H3Evo Wiki
-* [Home][home]
-* [SoD Changes][SoDChanges]
-* [ToW Alternate Creatures][ToWAlternateCreatures]
-    - [Castle][ToWCastleAlternateCreatures]
 
-[home]: https://github.com/myproject/wiki/Home
+* [Home](https://github.com/myproject/wiki/Home)
+* [SoD Changes](https://github.com/krs0/H3Evo/wiki/SoD-Changes)
+* [ToW Alternate Creatures](https://github.com/krs0/H3Evo/wiki/ToW-Alternate-Creatures)
+    <details>
+        <summary>Castle</summary>
+        * [Castle](https://github.com/krs0/H3Evo/wiki/ToW-Castle-Alternative-Creatures)
+    </details>
+
+[Home]: https://github.com/myproject/wiki/Home
 [SoDChanges]: https://github.com/krs0/H3Evo/wiki/SoD-Changes
-[ToWAlternateCreatures]: https://github.com/krs0/H3Evo/wiki/ToW-Alternate-Cretures
+[ToWAlternateCreatures]: https://github.com/krs0/H3Evo/wiki/ToW-Alternate-Creatures
 [ToWCastleAlternateCreatures]: https://github.com/krs0/H3Evo/wiki/ToW-Castle-Alternative-Creatures
-https://github.com/krs0/H3Evo/wiki
+Explanation:
