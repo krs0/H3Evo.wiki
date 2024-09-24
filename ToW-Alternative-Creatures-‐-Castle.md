@@ -1,14 +1,13 @@
 ### `Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` and `Paladins`  
 
-## Modified Castle Build Tree
+### Cathedral Dwelling
+![Castle Cathedral](https://github.com/user-attachments/assets/a53e9e1c-f9f6-4aaa-b71a-4fc5d7325d59)
 
 <img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=75% height=75%>  
 
-### Cathedral Dwelling
-
-| On Adventure map               | Build Cost                     |
+| Build Cost                     | Upgrade Cost                     |
 |:------------------------------:|:------------------------------:|
-| ![Castle Cathedral ADV](https://github.com/user-attachments/assets/a53e9e1c-f9f6-4aaa-b71a-4fc5d7325d59)  | ![Castle Cathedral](https://github.com/user-attachments/assets/1c8f0b8e-23a2-4636-8ae3-10ab0485540f) |
+| ![Castle Cathedral](https://github.com/user-attachments/assets/1c8f0b8e-23a2-4636-8ae3-10ab0485540f) | ![Castle Cathedral Upg](https://github.com/user-attachments/assets/aeccee3c-5b9e-4ba6-886a-abd51b799f6a)
 
 ### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
 
