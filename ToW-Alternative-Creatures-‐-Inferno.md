@@ -1,8 +1,14 @@
 # Inferno
 `Lust Chambers` can be built instead of `Daemon Gate`. This will allow recruiting of `Lilims` and `Succubi`  
 
-<img src="https://github.com/user-attachments/assets/146ee21b-99b5-47d5-a4c2-996676333593" width=75% height=75%>  
+### Lust Chambers Dwelling
+![Inferno Lust Chambers](https://github.com/user-attachments/assets/ee4037eb-3dba-4090-bc9e-814590c98316)
 
+<img src="https://github.com/user-attachments/assets/146ee21b-99b5-47d5-a4c2-996676333593" width=75% height=75%>    
+
+| Build Cost                     | Upgrade Cost                   |
+|:------------------------------:|:------------------------------:|
+|![Inferno Lust Chambers](https://github.com/user-attachments/assets/0321b9e9-06e8-4cfc-a552-f3ac9d3fe1c0) | ![Inferno Lust Chambers Upg](https://github.com/user-attachments/assets/410ee86a-2767-42f8-bb38-a5b79dbaa696) |  
 
 ## ![image](https://github.com/user-attachments/assets/d3e068ae-822b-43a4-9644-342432713793)  **Succubus**
 
