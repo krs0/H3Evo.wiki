@@ -1,7 +1,14 @@
 # Conflux
 `Drowned Hall` can be built instead of `Altar of Water`. This will allow recruiting of `Tritons` and `Abyssal Tritons`  
 
-<img src="https://github.com/user-attachments/assets/00e51890-bff1-4cee-972c-a74fc23360a7" width=75% height=75%>  
+### Drowned Hall
+![Conflux Drowned Hall](https://github.com/user-attachments/assets/6a75533c-dc3f-4489-abf4-a8877e706adf)
+
+<img src="https://github.com/user-attachments/assets/00e51890-bff1-4cee-972c-a74fc23360a7" width=75% height=75%> 
+
+| Build Cost                     | Upgrade Cost                   |
+|:------------------------------:|:------------------------------:|
+| ![Conflux Drowned Hall](https://github.com/user-attachments/assets/cfab3fc5-0d17-4fad-8472-8cf208f4fab4) | ![Conflux Drowned Hall Upg](https://github.com/user-attachments/assets/efc8a6ce-d8df-4f68-b48f-375b0f7b55ca) |  
 
 ## ![image](https://github.com/user-attachments/assets/524e73b5-cd46-47bc-bd11-bee6e6d5a4fa)  **Triton**
 
