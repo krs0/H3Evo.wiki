@@ -1,7 +1,15 @@
 # Tower
 `Dragon Factory` can be built instead of `Cloud Temple`. This will allow recruiting of `Drake Golems` and `Dragon Golems`  
 
-<img src="https://github.com/user-attachments/assets/8d77f179-f70d-452a-ada8-b28d318b6eda" width=75% height=75%>  
+### Dragon Factory Dwelling
+
+![Tower Dragon Factory](https://github.com/user-attachments/assets/ae6f2e78-3ef9-4eff-b0d0-68328980e343)
+
+<img src="https://github.com/user-attachments/assets/8d77f179-f70d-452a-ada8-b28d318b6eda" width=75% height=75%>   
+
+| Build Cost                     | Upgrade Cost                   |
+|:------------------------------:|:------------------------------:|
+|![Tower Dragon Factory](https://github.com/user-attachments/assets/782d696e-a26e-411f-b0a6-5459eec5cbaa) | ![Tower Dragon Factory Upg](https://github.com/user-attachments/assets/1e390c14-aa68-43bd-8f80-ba3c89db9ee8) |  
 
 ## ![image](https://github.com/user-attachments/assets/146d35be-5fc5-45db-b264-40e9a8cc8818)  **Drake Golem**
 
