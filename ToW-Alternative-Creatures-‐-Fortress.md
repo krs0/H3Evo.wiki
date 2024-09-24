@@ -1,7 +1,15 @@
 # Fortress
 `Swamp Hut` can be built instead of `Gorgon Lair`. This will allow recruiting of `Troll Hags` and `Troll Witches`  
 
-<img src="https://github.com/user-attachments/assets/2f814fe8-11ff-4772-a04f-90383e903972" width=75% height=75%> 
+### Swamp Hut Dwelling
+
+![Fortress Swamp Hut ADV](https://github.com/user-attachments/assets/55967528-c0d5-4a71-b33b-e10aa53a6433)
+
+<img src="https://github.com/user-attachments/assets/2f814fe8-11ff-4772-a04f-90383e903972" width=75% height=75%>   
+
+| Build Cost                     | Upgrade Cost                   |
+|:------------------------------:|:------------------------------:|
+|![Fortress Swamp Hut](https://github.com/user-attachments/assets/e6778e16-e2e6-4d32-87d7-5ee0b1b5b0a5) | ![Fortress Swamp Hut Upg](https://github.com/user-attachments/assets/e4edb45b-1ab3-41d8-9c73-ae100ecfcd90) |  
 
 ## ![image](https://github.com/user-attachments/assets/15041a89-5c3a-4510-bd1b-1c4b8430caf2)  **Troll Hag**
 
