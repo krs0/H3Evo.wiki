@@ -1,7 +1,15 @@
 # Stronghold
 `Ziggurat` can be built instead of `Cyclops Cave`. This will allow recruiting of `Couatls` and `Quetzalcouatls`  
 
+### Ziggurat Dwelling
+
+![Stronghold Ziggurat](https://github.com/user-attachments/assets/24eb3c66-c8c2-4c9a-a106-fa42bc1f97d2)
+
 <img src="https://github.com/user-attachments/assets/4db4a99c-600d-4f8e-95aa-adfa609e4671" width=75% height=75%>  
+
+| Build Cost                     | Upgrade Cost                   |
+|:------------------------------:|:------------------------------:|
+|![Stronghold Ziggurat](https://github.com/user-attachments/assets/d179a245-fa2b-4c57-a8bd-b5c086e6654e) | ![Stronghold Ziggurat Upg](https://github.com/user-attachments/assets/ac14f037-1a3b-46c3-a046-ed45127bacd6) |  
 
 ## ![image](https://github.com/user-attachments/assets/3017da78-79fa-4f7a-8ec8-b54491a8aa4b)  **Couatl**
 
