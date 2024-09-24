@@ -1,9 +1,16 @@
-# Castle
-`Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` and `Paladins`  
+### `Cathedral` can be built instead of `Portal of Glory`. This will allow recruiting of `Templars` and `Paladins`  
+
+## Modified Castle Build Tree
 
 <img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=75% height=75%>  
 
-## ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
+### Cathedral Dwelling
+
+| On Adventure map               | Build Cost                     |
+|:------------------------------:|:------------------------------:|
+| ![Castle Cathedral ADV](https://github.com/user-attachments/assets/a53e9e1c-f9f6-4aaa-b71a-4fc5d7325d59)  | ![Castle Cathedral](https://github.com/user-attachments/assets/1c8f0b8e-23a2-4636-8ae3-10ab0485540f) |
+
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac)  **Templar**
 
 | **Stats**             |                                                                                                                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -18,7 +25,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 30% bonus to Destroy Undead spell power. |
 
 
-## ![image](https://github.com/user-attachments/assets/7ab5e64d-c4ba-4c4c-bb6a-4a21f2147c91)  **Paladin**
+### ![image](https://github.com/user-attachments/assets/7ab5e64d-c4ba-4c4c-bb6a-4a21f2147c91)  **Paladin**
 
 | **Stats**             |                                                                                                                                                                                                 |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
