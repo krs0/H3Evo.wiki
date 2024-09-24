@@ -5,7 +5,7 @@
 
 <img src="https://github.com/user-attachments/assets/de671395-ace4-46ee-9aab-9e3cc7456503" width=75% height=75%>  
 
-| Build Cost                     | Upgrade Cost                     |
+| Build Cost                     | Upgrade Cost                   |
 |:------------------------------:|:------------------------------:|
 | ![Castle Cathedral](https://github.com/user-attachments/assets/1c8f0b8e-23a2-4636-8ae3-10ab0485540f) | ![Castle Cathedral Upg](https://github.com/user-attachments/assets/aeccee3c-5b9e-4ba6-886a-abd51b799f6a)
 
