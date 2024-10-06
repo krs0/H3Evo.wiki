@@ -1,3 +1,13 @@
+# Town Screen
+![Forge Town Screen](https://github.com/user-attachments/assets/2b9eca1a-ebf2-4af7-a8ef-4b8ad8addaf7)
+
+# Army on Battlefield
+![Forge On Battlefield](https://github.com/user-attachments/assets/44f7237c-ab44-426e-befb-e1b1215b74bf)
+
+# Puzzle Map
+![image](https://github.com/user-attachments/assets/7ca7380a-d6f1-4c2b-81ae-a6820e547552)  
+
+# Units
 ### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Grunt Soldier 2K**
 
 | **Stats**             |                                                                                                                                                                                              |
@@ -120,14 +130,97 @@
 | **Special Abilities** | - **Casts (2)**: Can cast spells after attacking. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Shooter**: Can attack from a distance. <br> - **Meteor Shower**: Specific spell power with 20 damage. |
 
 
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Jump Soldier**
+
+| **Stats**             |                                                                                                                                                                                                |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                                             |
+| **Attack Skill**      | 15                                                                                                                                                                                            |
+| **Defense Skill**     | 13                                                                                                                                                                                            |
+| **Damage**            | 10-20                                                                                                                                                                                         |
+| **Health**            | 60                                                                                                                                                                                            |
+| **Speed**             | 8                                                                                                                                                                                             |
+| **Cost**              | 750 gold                                                                                                                                                                                      |
+| **Growth**            | 2.5 per week                                                                                                                                                                                 |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 3-30%. |
 
 
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Jump Trooper**
 
-# Town Screen
-![Forge Town Screen](https://github.com/user-attachments/assets/2b9eca1a-ebf2-4af7-a8ef-4b8ad8addaf7)
+| **Stats**             |                                                                                                                                                                                                   |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 5                                                                                                                                                                                               |
+| **Attack Skill**      | 18                                                                                                                                                                                              |
+| **Defense Skill**     | 18                                                                                                                                                                                              |
+| **Damage**            | 15-20                                                                                                                                                                                           |
+| **Health**            | 70 (updated from 60)                                                                                                                                                                          |
+| **Speed**             | 10                                                                                                                                                                                              |
+| **Cost**              | 1000 gold                                                                                                                                                                                      |
+| **Growth**            | 2.5 per week (no change)                                                                                                                                                                       |
+| **AI Value**          | 1600 (updated from 1262)                                                                                                                                                                       |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 4-40%.  |
 
-# Army on Battlefield
-![Forge On Battlefield](https://github.com/user-attachments/assets/44f7237c-ab44-426e-befb-e1b1215b74bf)
 
-# Puzzle Map
-![image](https://github.com/user-attachments/assets/7ca7380a-d6f1-4c2b-81ae-a6820e547552)
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Naga Tank**
+
+| **Stats**             |                                                                                                                                                                                                   |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 6                                                                                                                                                                                               |
+| **Attack Skill**      | 18                                                                                                                                                                                              |
+| **Defense Skill**     | 15                                                                                                                                                                                              |
+| **Damage**            | 20-25                                                                                                                                                                                           |
+| **Health**            | 130                                                                                                                                                                                             |
+| **Speed**             | 6                                                                                                                                                                                               |
+| **Cost**              | 1500 gold                                                                                                                                                                                      |
+| **Growth**            | 1.5 per week                                                                                                                                                                                   |
+| **AI Value**          | 2449                                                                                                                                                                                            |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation.                   |
+
+
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Naga Heavy Tank**
+
+| **Stats**             |                                                                                                                                                                                                   |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 6                                                                                                                                                                                               |
+| **Attack Skill**      | 18                                                                                                                                                                                              |
+| **Defense Skill**     | 20                                                                                                                                                                                              |
+| **Damage**            | 25-35                                                                                                                                                                                           |
+| **Health**            | 130                                                                                                                                                                                             |
+| **Speed**             | 8                                                                                                                                                                                               |
+| **Cost**              | 2000 gold                                                                                                                                                                                      |
+| **Growth**            | 1.5 per week                                                                                                                                                                                   |
+| **AI Value**          | 2809                                                                                                                                                                                            |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation. <br> - **Panzer**: Immune to land mine spells.  |
+
+
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Juggernaut**
+
+| **Stats**             |                                                                                                                                                                                                   |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 7                                                                                                                                                                                               |
+| **Attack Skill**      | 25                                                                                                                                                                                              |
+| **Defense Skill**     | 25                                                                                                                                                                                              |
+| **Damage**            | 45-70 (updated from 45-60)                                                                                                                                                                     |
+| **Health**            | 250                                                                                                                                                                                             |
+| **Speed**             | 8                                                                                                                                                                                               |
+| **Cost**              | 5500 gold, 3 crystal                                                                                                                                                                          |
+| **Growth**            | 1 per week (updated from 0.5 per week)                                                                                                                                                       |
+| **AI Value**          | 8577 (updated from 7500)                                                                                                                                                                      |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely.        |
+
+
+### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Dreadnought**
+
+| **Stats**             |                                                                                                                                                                                                   |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Level**             | 7                                                                                                                                                                                               |
+| **Attack Skill**      | 40                                                                                                                                                                                              |
+| **Defense Skill**     | 40                                                                                                                                                                                              |
+| **Damage**            | 45-70 (unchanged)                                                                                                                                                                     |
+| **Health**            | 400                                                                                                                                                                                             |
+| **Speed**             | 13 (updated from 10)                                                                                                                                                                          |
+| **Cost**              | 10,000 gold, 5 crystal                                                                                                                                                                         |
+| **Growth**            | 1 per week (unchanged)                                                                                                                                                                           |
+| **AI Value**          | 9,000 (updated from 14,000)                                                                                                                                                                      |
+| **Fight Value**       | 7,635 (unchanged)                                                                                                                                                                       |
+| **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely. <br> - **One Punch**: Destroys 50 health points (addInfo: 1).        |
