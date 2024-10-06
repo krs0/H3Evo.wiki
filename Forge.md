@@ -183,7 +183,7 @@
 | **Speed**             | 6                                                                                                                                                                                               |
 | **Cost**              | 1500 gold                                                                                                                                                                                      |
 | **Growth**            | 1.5 per week                                                                                                                                                                                                                                                                                                                                                                            |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation.                   |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects.                   |
 
 
 ### ![image](https://github.com/user-attachments/assets/cce30821-56b6-46f9-bc96-e660b5f9a161) **Naga Heavy Tank** recruited from Garage
@@ -198,7 +198,7 @@
 | **Speed**             | 8                                                                                                                                                                                               |
 | **Cost**              | 2000 gold                                                                                                                                                                                      |
 | **Growth**            | 1.5 per week                                                                                                                                                                                                                                                                                                                                                                          |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation. <br> - **Panzer**: Immune to land mine spells.  |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Panzer**: Immune to land mine spells.  |
 
 
 ### ![image](https://github.com/user-attachments/assets/7a16a491-10cd-44a5-b545-e09225d11f89) **Juggernaut** recruited from Ancient Refinery
