@@ -40,7 +40,7 @@
 | **Shots**             | 16                                                                                                                                                                                           |
 | **Special Abilities** | - **Shooter**: Can attack from a distance. <br> - **Free Shooting**: Can shoot without penalty from obstacles. <br> - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. |
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Cyber Dead**
+### ![image](https://github.com/user-attachments/assets/c0d8a86c-b88c-4302-9054-a21ff7e44ec2) **Cyber Dead** recruited from Slaughterhouse
 
 | **Stats**             |                                                                                                                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -55,7 +55,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Dead**: Creature is considered Undead. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Cyber Zombie**
+### ![image](https://github.com/user-attachments/assets/fa2d15d5-05b5-466f-91b0-416ea979e226) **Cyber Zombie** recruited from Slaughterhouse
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -70,7 +70,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Blood for the Blood God**: 100% damage increase before attacking. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Pyro** 
+### ![image](https://github.com/user-attachments/assets/0b4edb61-8650-42a1-8942-2b875cdd2504) **Pyro** recruited from Fire Basin
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -85,7 +85,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Two Hex Attack Breath**: Ability to attack two hexes away. <br> - **Spell Damage Reduction**: 25% reduction from fire damage. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Pyromaniac** 
+### ![image](https://github.com/user-attachments/assets/5747b2af-234a-4201-a4e7-268cef85c44b) **Pyromaniac** recruited from Fire Basin
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -100,7 +100,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Two Hex Attack Breath**: Ability to attack two hexes away. <br> - **Spell Damage Reduction**: 50% reduction from fire damage. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Stringer** 
+### ![image](https://github.com/user-attachments/assets/2bec1d1b-f291-4805-b018-60c23a2792dc) **Stringer** recruited from Stingers Post
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -115,7 +115,7 @@
 | **Special Abilities** | - **Casts (2)**: Can cast spells after attacking. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Shooter**: Can attack from a distance. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Bruiser** 
+### ![image](https://github.com/user-attachments/assets/ab26d49f-5d4d-4349-8103-5a284a92064e) **Bruiser** recruited from Stingers Post
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
