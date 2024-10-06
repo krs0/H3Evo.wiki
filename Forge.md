@@ -12,11 +12,12 @@
 ### ![image](https://github.com/user-attachments/assets/4dbd4aa8-9044-46ec-8487-d78abe97bdbe) **Booster Cart** available in Blacksmith
 
 | **Stats**             |                                                                                                                                                                                               |
-|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|                                                                                                                                                                                                                                                                                                                         |
-| **Defense**           | 7                                                                                                                                                                                                                                                                                                                                                                            |
-| **Health**            | 100 (unchanged)                                                                                                                                                                                                                                                                                                                                                                |
-| **Cost**              | 1,500 gold                                                                                                                                                                                                                                                                                                                                                                   |
-| **Abilities**         | The Booster Cart makes all shooters in army deal 35% more damage. |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Defense**           | 7                                                                                                                                                                                            |
+| **Health**            | 100                                                                                                                                                                               |
+| **Cost**              | 1,500 gold                                                                                                                                                                                    |
+| **Abilities**         | The Booster Cart makes all shooters in army deal 35% more damage.                                                                                                                          |
+
 
 ### ![image](https://github.com/user-attachments/assets/d51cb1b0-3739-4a4d-aa23-81cc37d22dc6) **Grunt Soldier 2K** recruited from Blaster Arsenal
 
