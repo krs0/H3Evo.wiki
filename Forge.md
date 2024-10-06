@@ -228,4 +228,9 @@
 | **Speed**             | 13 (updated from 10)                                                                                                                                                                          |
 | **Cost**              | 10,000 gold, 5 crystal                                                                                                                                                                         |
 | **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                 |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely. <br> - **One Punch**: Destroys 50 health points.        |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely. <br> - **One Punch**: Destroys 50 health points.        |  
+
+# Heroes
+## Cyborgs - Might
+
+## Techno Junkies - Magic
