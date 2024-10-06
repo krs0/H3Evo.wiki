@@ -8,7 +8,7 @@
 ![image](https://github.com/user-attachments/assets/7ca7380a-d6f1-4c2b-81ae-a6820e547552)  
 
 # Units
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Grunt Soldier 2K** recruited from Blaster Arsenal
+### ![image](https://github.com/user-attachments/assets/d51cb1b0-3739-4a4d-aa23-81cc37d22dc6) **Grunt Soldier 2K** recruited from Blaster Arsenal
 
 | **Stats**             |                                                                                                                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -24,7 +24,7 @@
 | **Shots**             | 8                                                                                                                                                                                            |
 | **Special Abilities** | - **Shooter**: Can attack from a distance. <br> - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures.                                                    |  
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Foot Soldier 2K** recruited from Blaster Arsenal
+### ![image](https://github.com/user-attachments/assets/11361836-7c40-4ddc-b4d3-f87d1311fb3d) **Foot Soldier 2K** recruited from Blaster Arsenal
 
 | **Stats**             |                                                                                                                                                                                              |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
