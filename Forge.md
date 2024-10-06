@@ -182,7 +182,7 @@
 | **Health**            | 130                                                                                                                                                                                             |
 | **Speed**             | 6                                                                                                                                                                                               |
 | **Cost**              | 1500 gold                                                                                                                                                                                      |
-| **Growth**            | 1.5 per week                                                                                                                                                                                                                                                                                                                                                                            |
+| **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                                            |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects.                   |
 
 
@@ -197,7 +197,7 @@
 | **Health**            | 130                                                                                                                                                                                             |
 | **Speed**             | 8                                                                                                                                                                                               |
 | **Cost**              | 2000 gold                                                                                                                                                                                      |
-| **Growth**            | 1.5 per week                                                                                                                                                                                                                                                                                                                                                                          |
+| **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                                          |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Panzer**: Immune to land mine spells.  |
 
 
