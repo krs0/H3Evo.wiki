@@ -100,7 +100,7 @@
 | **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Two Hex Attack Breath**: Ability to attack two hexes away. <br> - **Spell Damage Reduction**: 50% reduction from fire damage. |
 
 
-### ![image](https://github.com/user-attachments/assets/2bec1d1b-f291-4805-b018-60c23a2792dc) **Stringer** recruited from Stingers Post
+### ![image](https://github.com/user-attachments/assets/2bec1d1b-f291-4805-b018-60c23a2792dc) **Stinger** recruited from Stingers Post
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -130,7 +130,7 @@
 | **Special Abilities** | - **Casts (2)**: Can cast spells after attacking. <br> - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Shooter**: Can attack from a distance. <br> - **Meteor Shower**: Specific spell power with 20 damage. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Jump Soldier**
+### ![image](https://github.com/user-attachments/assets/cbcc1c7a-5ce3-4080-90b2-0257fcbe7fe9) **Jump Soldier** recruited from Airstrip
 
 | **Stats**             |                                                                                                                                                                                                |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -145,7 +145,7 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 3-30%. |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Jump Trooper**
+### ![image](https://github.com/user-attachments/assets/0d462eff-2e11-40c7-bc97-91f2dd9403ae) **Jump Trooper** recruited from Airstrip
 
 | **Stats**             |                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -161,7 +161,7 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 4-40%.  |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Naga Tank**
+### ![image](https://github.com/user-attachments/assets/82d6c936-6093-4ce6-851c-e491a620a1c3) **Naga Tank** recruited from Garage
 
 | **Stats**             |                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -177,7 +177,7 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation.                   |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Naga Heavy Tank**
+### ![image](https://github.com/user-attachments/assets/cce30821-56b6-46f9-bc96-e660b5f9a161) **Naga Heavy Tank** recruited from Garage
 
 | **Stats**             |                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -193,7 +193,7 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Multi Attack**: Can attack multiple times without retaliation. <br> - **Panzer**: Immune to land mine spells.  |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Juggernaut**
+### ![image](https://github.com/user-attachments/assets/7a16a491-10cd-44a5-b545-e09225d11f89) **Juggernaut** recruited from Ancient Refinery
 
 | **Stats**             |                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -209,7 +209,7 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale to all Forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely.        |
 
 
-### ![image](https://github.com/user-attachments/assets/0ece8fba-e11d-4737-9810-64c1b8c8e8ac) **Dreadnought**
+### ![image](https://github.com/user-attachments/assets/cc560cdb-ea13-4871-8362-1f9d50c8ecd2) **Dreadnought** recruited from Ancient Refinery
 
 | **Stats**             |                                                                                                                                                                                                   |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
