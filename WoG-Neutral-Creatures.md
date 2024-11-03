@@ -1,5 +1,6 @@
 ![CPrL173M](https://github.com/user-attachments/assets/61c73bdd-058e-45ea-b655-4598ef8f97ce) **Santa Gremlin** 
-recruited from **Snowman** ![Zsgdw001](https://github.com/user-attachments/assets/beb2c7fd-6ad8-468a-b1f8-06e8b0d2aaa0)
+recruited from **Snowman** ![173](https://github.com/user-attachments/assets/a66bebca-5a73-4eb9-89af-3137286885b2)
+
 
 | **Stats**             |                                                                                                       |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------|
@@ -16,7 +17,8 @@ recruited from **Snowman** ![Zsgdw001](https://github.com/user-attachments/asset
 
 
 ![CPrL192Z](https://github.com/user-attachments/assets/5e0436bc-a02b-41fe-bc11-3086af19d8c1) **Sylvan Centaur**
-recruited from **Sylvan Homestead** ![Zcg19202](https://github.com/user-attachments/assets/7b2dd222-efa7-456b-a6e1-f0c332e373b2)
+recruited from **Sylvan Homestead** ![192](https://github.com/user-attachments/assets/b0ff3bf6-d9a9-4065-ba31-122c9fa2e519)
+
 
 | **Stats**             |                                                                                    |
 |-----------------------|------------------------------------------------------------------------------------------------------|
@@ -36,7 +38,7 @@ recruited from **Sylvan Homestead** ![Zcg19202](https://github.com/user-attachme
 
 
 ![CPrL170M](https://github.com/user-attachments/assets/3f51dc73-2ed0-47ed-8e01-2ba3871c5e36) **Arctic Sharpshooter**
-recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-attachments/assets/ff18da10-bdda-46cd-bb2e-f19a054fe5f9)
+recruited from **Snow Covered Position** ![170z](https://github.com/user-attachments/assets/0013fcc2-8158-401f-a19b-cf0425bd6871)  
 
 | **Stats**             |                                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------------------|
@@ -52,7 +54,8 @@ recruited from **Snow Covered Position** ![Pav1172z](https://github.com/user-att
 | **Weekly Growth**     | 3 per week                                                                                                |
 
 ![CPrL171M](https://github.com/user-attachments/assets/f60b0cc5-b83b-4248-8f96-fc3df7fac5a2) **Lava Sharpshooter**
-recruited from **Rock Covered Position** ![Zavg1710](https://github.com/user-attachments/assets/5763e8fa-7503-4f1c-8e8e-72a153b5a0c4)
+recruited from **Rock Covered Position** ![171z](https://github.com/user-attachments/assets/fc84cf3f-94b9-42c2-ae84-29bc75d4d4cf)
+
 
 | **Stats**             |                                                                                    |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
@@ -69,7 +72,8 @@ recruited from **Rock Covered Position** ![Zavg1710](https://github.com/user-att
 
 
 ![CPrL195Z](https://github.com/user-attachments/assets/b1e28ef9-3cea-405e-8ec4-160048ae465c) **Hell Steed**
-recruited from **Hell Rift** ![ÍÍRift11](https://github.com/user-attachments/assets/03064f2d-fd96-4fad-a9c1-2b52af7216cf)
+recruited from **Hell Rift** ![195](https://github.com/user-attachments/assets/7a0a3381-2f02-4e39-b9a3-47a589ee3e78)
+
 
 | **Stats**             |                                                                                    |
 |-----------------------|--------------------------------------------------------------------------------------------------|
@@ -86,7 +90,7 @@ recruited from **Hell Rift** ![ÍÍRift11](https://github.com/user-attachments/a
 
 
 ![CPrL172M](https://github.com/user-attachments/assets/f78a6599-a619-4489-9ba9-30aeaa0d56ef) **Nightmare**
-recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-attachments/assets/7c03c7ab-af40-42fe-a5ce-0feca131d966)
+recruited from **Dream Horse-shoe** ![173a](https://github.com/user-attachments/assets/eef36fad-ad17-44eb-b4a2-4621950c60f5)
 
 | **Stats**             |                                                                                    |
 |-----------------------|-------------------------------------------------------------------------------------------------|
@@ -103,7 +107,8 @@ recruited from **Dream Horse-shoe** ![ZvsBh001](https://github.com/user-attachme
 
 
 ![CPrL169M](https://github.com/user-attachments/assets/4f25168f-c911-4ccf-a73c-ace6d6c84c6f) **War Zealot**
-recruited from **Lost Friary** ![apzea001](https://github.com/user-attachments/assets/4f5c929e-b9b0-4b29-8b22-5d1fc88583dd)
+recruited from **Lost Friary** ![169](https://github.com/user-attachments/assets/2fa6421f-98ae-4632-916f-83b68abf7ea5)
+
 
 | **Stats**             |                                                                                               |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -120,7 +125,8 @@ recruited from **Lost Friary** ![apzea001](https://github.com/user-attachments/a
 
 
 ![CPrL193Z](https://github.com/user-attachments/assets/50f54365-fca5-4d40-a70d-ac18ca124c10) **Sorceress**
-recruited from **Enchanted Tower** ![ÍSpire26](https://github.com/user-attachments/assets/4c7698ad-d43f-4553-9f05-6c2235388367)
+recruited from **Enchanted Tower** ![193](https://github.com/user-attachments/assets/5a11e1ab-681f-433e-85f2-b47376dcca50)
+
 
 | **Stats**             |                                                                                                      |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -137,7 +143,8 @@ recruited from **Enchanted Tower** ![ÍSpire26](https://github.com/user-attachme
 
 
 ![CPrL168M](https://github.com/user-attachments/assets/f2a56dd3-27bb-41d2-9941-568c68d4af9d) **Gorynych**
-recruited from **Vast Cavern** ![Avg172b7](https://github.com/user-attachments/assets/4cb05b1c-cbc5-42ff-9aa9-0e9c90f3cd7d)
+recruited from **Vast Cavern** ![172b](https://github.com/user-attachments/assets/2f7a6f7b-c61f-4a51-adeb-bc482618a773)
+
 
 | **Stats**             |                                                                                              |
 |-----------------------|------------------------------------------------------------------------------------------------------------|
@@ -154,7 +161,8 @@ recruited from **Vast Cavern** ![Avg172b7](https://github.com/user-attachments/a
 
 
 ![CPrL196Z](https://github.com/user-attachments/assets/2a9d4433-8a14-4292-98fa-7b3d10c7be90) **Dracolich**
-recruited from **Dragon Graveyard** ![Zcg19613](https://github.com/user-attachments/assets/38fbde5d-9cdb-4d30-8f45-09d9ba0c393d)
+recruited from **Dragon Graveyard** ![172a](https://github.com/user-attachments/assets/8d36ab7a-f58c-40af-94ad-5c7532425ee9)
+
 
 | **Stats**             |                                                                                            |
 |-----------------------|----------------------------------------------------------------------------------------------------------|
