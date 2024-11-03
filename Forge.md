@@ -231,6 +231,29 @@
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely. <br> - **One Punch**: Destroys 50 health points.        |  
 
 # Heroes
+
 ## Cyborgs - Might
 
+- **Primary Skills:**
+  - Attack: 3
+  - Defence: 1
+  - Spellpower: 1
+  - Knowledge: 2
+
+### Deckard
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Deckard's state-of-the-art heavy armor fully lives up to its expectations. The mere sight of this impregnable cyborg on the battlefield can fill his troops with strength to weather the onslaught of bullets and blows. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Image**     |                                                                                                                                                                                   |
+| **Specialty** | Armorer                                                                                                                                                                           |
+
+---
+
 ## Techno Junkies - Magic
+
+- **Primary Skills:**
+  - Attack: 1
+  - Defence: 0
+  - Spellpower: 3
+  - Knowledge: 2
