@@ -240,13 +240,30 @@
   - Spellpower: 1
   - Knowledge: 2
 
-### Deckard
+### ![image](https://github.com/user-attachments/assets/67997188-deb2-48db-9749-b6b3c4f48216) Deckard 
 | Attribute   | Description                                                                                                                                                                         |
 |-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Biography** | Deckard's state-of-the-art heavy armor fully lives up to its expectations. The mere sight of this impregnable cyborg on the battlefield can fill his troops with strength to weather the onslaught of bullets and blows. |
-| **Gender**    | Male                                                                                                                                                                              |
-| **Image**     |                                                                                                                                                                                   |
+| **Gender**    | Male                                                                                                                                                                                                                                                                                                                                            |
 | **Specialty** | Armorer                                                                                                                                                                           |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/885b1bb0-634b-445a-923f-b3fc19848ea4)  Sunnith
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Sunnith and her band of renegade Nagas led the lives of fugitives after defying their Bracadan masters. With their tails bruised and torn from the long years of roaming, she and her sisters have finally found a safe haven in the embrace of steel and circuits. |
+| **Gender**    | Female                                                                                                                                                                                                                                                                                                                                                              |
+| **Specialty** | Tanks                                                                                                                                                                             |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/13a924d2-3414-47e3-97f0-10a236b07de4)  Sturm
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | A cruel warlord, who quickly rose in ranks thanks to his destructive skills and thirst for power. Some say that he plans to overthrow Kastore himself one day.                    |
+| **Gender**    | Male                                                                                                                                                                              |                                                                                                                                                                                   |
+| **Specialty** | Meteor Shower                                                                                                                                                                     |
 
 ---
 
