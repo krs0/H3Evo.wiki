@@ -18,6 +18,8 @@
 | **Cost**              | 1,500 gold                                                                                                                                                                                    |
 | **Abilities**         | The Booster Cart makes all shooters in army deal 35% more damage.                                                                                                                          |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/d51cb1b0-3739-4a4d-aa23-81cc37d22dc6) **Grunt Soldier 2K** recruited from Blaster Arsenal
 
@@ -35,6 +37,8 @@
 | **Shots**             | 8                                                                                                                                                                                            |
 | **Special Abilities** | - **Shooter**: Can attack from a distance. <br> - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures.                                                    |  
 
+---
+
 ### ![image](https://github.com/user-attachments/assets/11361836-7c40-4ddc-b4d3-f87d1311fb3d) **Foot Soldier 2K** recruited from Blaster Arsenal
 
 | **Stats**             |                                                                                                                                                                                              |
@@ -51,6 +55,8 @@
 | **Shots**             | 16                                                                                                                                                                                           |
 | **Special Abilities** | - **Shooter**: Can attack from a distance. <br> - **Free Shooting**: Can shoot without penalty from obstacles. <br> - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. |
 
+---
+
 ### ![image](https://github.com/user-attachments/assets/c0d8a86c-b88c-4302-9054-a21ff7e44ec2) **Cyber Dead** recruited from Slaughterhouse
 
 | **Stats**             |                                                                                                                                                                                              |
@@ -64,6 +70,8 @@
 | **Cost**              | 155 gold                                                                                                                                                                                      |
 | **Growth**            | 7 per week                                                                                                                                                                                  |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Dead**: Creature is considered Undead. |
+
+---
 
 
 ### ![image](https://github.com/user-attachments/assets/fa2d15d5-05b5-466f-91b0-416ea979e226) **Cyber Zombie** recruited from Slaughterhouse
@@ -80,6 +88,8 @@
 | **Growth**            | 7 per week                                                                                                                                                                                   |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Blood for the Blood God**: 100% damage increase before attacking. |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/0b4edb61-8650-42a1-8942-2b875cdd2504) **Pyro** recruited from Fire Basin
 
@@ -94,6 +104,8 @@
 | **Cost**              | 275 gold                                                                                                                                                                                       |
 | **Growth**            | 5 per week (updated from 6)                                                                                                                                                                 |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Two Hex Attack Breath**: Ability to attack two hexes away. <br> - **Spell Damage Reduction**: 25% reduction from fire damage. |
+
+---
 
 
 ### ![image](https://github.com/user-attachments/assets/5747b2af-234a-4201-a4e7-268cef85c44b) **Pyromaniac** recruited from Fire Basin
@@ -110,6 +122,8 @@
 | **Growth**            | 5 per week (updated from 6)                                                                                                                                                                 |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Two Hex Attack Breath**: Ability to attack two hexes away. <br> - **Spell Damage Reduction**: 50% reduction from fire damage. |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/2bec1d1b-f291-4805-b018-60c23a2792dc) **Stinger** recruited from Stingers Post
 
@@ -124,6 +138,8 @@
 | **Cost**              | 500 gold (updated from 550)                                                                                                                                                                   |
 | **Growth**            | 3 per week                                                                                                                                                                                   |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Shooter**: Can attack from a distance. |
+
+---
 
 
 ### ![image](https://github.com/user-attachments/assets/ab26d49f-5d4d-4349-8103-5a284a92064e) **Bruiser** recruited from Stingers Post
@@ -140,6 +156,8 @@
 | **Growth**            | 3 per week                                                                                                                                                                                   |
 | **Special Abilities** | - **Casts (2)**: Can cast Meteor Shower with value 20 after attacking. <br> - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Shooter**: Can attack from a distance. <br> - **Meteor Shower**: Specific spell power with 20 damage. |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/cbcc1c7a-5ce3-4080-90b2-0257fcbe7fe9) **Jump Soldier** recruited from Airstrip
 
@@ -154,6 +172,8 @@
 | **Cost**              | 750 gold                                                                                                                                                                                      |
 | **Growth**            | 2.5 per week                                                                                                                                                                                 |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 3-30%. |
+
+---
 
 
 ### ![image](https://github.com/user-attachments/assets/0d462eff-2e11-40c7-bc97-91f2dd9403ae) **Jump Trooper** recruited from Airstrip
@@ -170,6 +190,8 @@
 | **Growth**            | 2.5 per week (no change)                                                                                                                                                                                                                                                                                                                                           |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Flying**: Can fly over obstacles. <br> - **Spell Immunity**: Immune to the "Slow" spell. <br> - **Damage Reduction**: Reduces all damage taken by 4-40%.  |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/82d6c936-6093-4ce6-851c-e491a620a1c3) **Naga Tank** recruited from Garage
 
@@ -185,6 +207,8 @@
 | **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                                            |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects.                   |
 
+---
+
 
 ### ![image](https://github.com/user-attachments/assets/cce30821-56b6-46f9-bc96-e660b5f9a161) **Naga Heavy Tank** recruited from Garage
 
@@ -199,6 +223,8 @@
 | **Cost**              | 2000 gold                                                                                                                                                                                      |
 | **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                                          |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Fearless**: Immune to fear effects. <br> - **Panzer**: Immune to land mine spells.  |
+
+---
 
 
 ### ![image](https://github.com/user-attachments/assets/7a16a491-10cd-44a5-b545-e09225d11f89) **Juggernaut** recruited from Ancient Refinery
@@ -217,8 +243,6 @@
 
 ---
 
-
-
 ### ![image](https://github.com/user-attachments/assets/cc560cdb-ea13-4871-8362-1f9d50c8ecd2) **Dreadnought** recruited from Ancient Refinery
 
 | **Stats**             |                                                                                                                                                                                                   |
@@ -232,6 +256,8 @@
 | **Cost**              | 10,000 gold, 5 crystal                                                                                                                                                                         |
 | **Growth**            | 1 per week                                                                                                                                                                                                                                                                                                                                                 |
 | **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely. <br> - **One Punch**: Destroys 50 health points.        |  
+
+---
 
 # Heroes
 
