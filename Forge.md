@@ -213,7 +213,10 @@
 | **Speed**             | 8                                                                                                                                                                                               |
 | **Cost**              | 5500 gold, 3 crystal                                                                                                                                                                          |
 | **Growth**            | 1 per week (updated from 0.5 per week)                                                                                                                                                                                                                                                                                                                          |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely.        |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Experience Slayer**: +3 experience from defeating enemy Kings. <br> - **Mechanical**: Non-living unit. <br> - **Unlimited**: Can retaliate infinitely.        |  
+
+---
+
 
 
 ### ![image](https://github.com/user-attachments/assets/cc560cdb-ea13-4871-8362-1f9d50c8ecd2) **Dreadnought** recruited from Ancient Refinery
