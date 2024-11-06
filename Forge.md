@@ -296,6 +296,51 @@
 
 ---
 
+### ![image](https://github.com/user-attachments/assets/1151534e-e033-4292-aabb-d5bd8ba512d9)  Flamius
+| Attribute   | Description                                                                                                                                                                                |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | When Kastore's troops began plundering vaults and ruins of the Ancients, Gogs, often inhabiting such areas, started joining the Heavenly Forge army. Flamius' skill with the advanced weaponry was leagues above his fellow kin, and he was more than eager to teach them the advantages of cybernetic enhancements. |
+| **Gender**    | Male                                                                                                                                                                                     |
+| **Specialty** | Pyros                                                                                                                                                                                    |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/a5aff629-3089-4e11-a19e-c51058783962)  Jules
+| Attribute   | Description                                                                                                                                                   |
+|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Even before the reactivation of the Heavenly Forge, Jules had always yearned to traverse the skies. Other Minotaurs called him crazy. Who's crazy now?     |
+| **Gender**    | Male                                                                                                                                                       |
+| **Specialty** | Jump Cadets                                                                                                                                                |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/1bfa2532-4961-48bb-94bb-646165a5a841)  Singhell
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Singhell was above average in terms of abilities among Living Dead, yet it was only after he received the blessing of the Heavenly Forge, that he reached his full potential. Cybernetic enhancements allowed him to assume a role of an outstanding commander. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Cyber Dead                                                                                                                                                                        |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/7f61abaa-1d1a-45db-b55a-d8f728194c8b)  Rengust
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | The kin to the late king Boragus, Rengust joined the quickly expanding Deyjan empire, in hope to turn the miraculous inventions of the Heavenly Forge into the tools of his vengeance. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Stingers                                                                                                                                                                          |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/39b7bd7b-4dab-48cc-83f2-07923fd825c7)  Sprinter 
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | First of the Krewlod's Goblin leaders to embrace the abominable technomancy. The lure of the lethal weaponry and monstrous raids was just too enticing.                            |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Grunts                                                                                                                                                                            |
+
+---
+
 ## Techno Junkies - Magic
 
 - **Primary Skills:**
