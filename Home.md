@@ -28,20 +28,7 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > DD doesn't work into tiles under Fog of War (unlike H3) 
 > DD will hint regarding tile being incompatible terrain type: water/land. (unlike H3)  
 > DD on incompatible terrain (water/land) will not spend mana, movement or decrease the allowed casts per day. (unlike H3)  
-> DD will initiate a fight upon landing on tile adjacent to neutral creature  
-
-# WoG
-From WoG only a small part is used:
-* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santagremlin`, `Sylvancentaur`, `Arcticsharpshooter`, `Lavasharpshooter`, `Nightmare`, `Hellsteed`, `Wogsorceress`, `Warzealot`, `Gorynych`, `Dracolich`
-* H3 Data patches - WoG Improvements to original Heroes III assets.
-* Map decorations - WoG Improvements to original Heroes III assets.
-* WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
-
-## Changes
-* Disabled all variations of Treasure chest. (only the green Treasure Chest added)  
-* Removed small prison. (HotA 1.7 version will be used)  
-* Reverted subpar Shrine Of Magic Level 3 graphics changes.  
-* Disabled `Werewolves` and their dwelling, because they exist also in ToW mod.  
+> DD will initiate a fight upon landing on tile adjacent to neutral creature    
 
 # Tides of War (ToW)
 For information about the mod you can visit this page [here](https://heroes3wog.net/the-tides-of-war-download-vcmi/)  
@@ -80,4 +67,17 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 * New Hero: `Bubonic` with specialty Plague Tent (Depends on Andruids original Plague Tent mod)
 
 ### Dungeon
-* `Mana Vortex` building cost increased from 1000 to 2500 gold
+* `Mana Vortex` building cost increased from 1000 to 2500 gold  
+
+# WoG
+From WoG only a small part is used:
+* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santagremlin`, `Sylvancentaur`, `Arcticsharpshooter`, `Lavasharpshooter`, `Nightmare`, `Hellsteed`, `Wogsorceress`, `Warzealot`, `Gorynych`, `Dracolich`
+* H3 Data patches - WoG Improvements to original Heroes III assets.
+* Map decorations - WoG Improvements to original Heroes III assets.
+* WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
+
+## Changes
+* Disabled all variations of Treasure chest. (only the green Treasure Chest added)  
+* Removed small prison. (HotA 1.7 version will be used)  
+* Reverted subpar Shrine Of Magic Level 3 graphics changes.  
+* Disabled `Werewolves` and their dwelling, because they exist also in ToW mod.
