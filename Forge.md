@@ -1,3 +1,11 @@
+[Town Screen](#town-screen)  
+[Army on Battlefield](#army-on-battlefield)  
+[Puzzle Map](#puzzle-map)  
+[Units](#units)  
+[Heroes](#heroes)  
+ - [Cyborgs - Might](#cyborgs---might) 
+ - [Techno Junkies - Magic](#techno-junkies---magic)
+
 # Town Screen
 ![Forge Town Screen](https://github.com/user-attachments/assets/2b9eca1a-ebf2-4af7-a8ef-4b8ad8addaf7)
 
