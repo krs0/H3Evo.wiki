@@ -348,3 +348,73 @@
   - Defence: 0
   - Spellpower: 3
   - Knowledge: 2
+
+### ![image](https://github.com/user-attachments/assets/0150bba3-31ba-4c01-965c-675620fa0fc1)  Agar
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | The rumours of Master Agar's demise were greatly exaggerated. Well ... not exactly. Despite having been slain in Enroth, this tenacious Lich appeared under various guises throughout the land, not unlike a certain Immortal Hero. Some strange magic must be at play. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Resurrection                                                                                                                                                                      |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/ef8ae051-2b3c-4bbb-9da2-e641505f48ac)  Charity 
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | After the Succession Wars, Charity left the continent of Enroth, lusting after more excitement and conflict. Eventually, she was attracted to the roaring call of the Heavenly Forge, like a moth drawn to the flame. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Sorcery                                                                                                                                                                           |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/b4201002-cbd1-4314-834b-a11977c16017)  Cistrict
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Cistrict's abilities and great ambition brought upon him the wrath of many Nighon Warlocks. When the Heavenly Forge blazed anew, he found himself before its gates, to seek restoration of the body ravaged by magic duels. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Resistance                                                                                                                                                                        |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/67f687b3-ba63-4953-91de-20de33be1f0d)  Elthas
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Elthas made his name when he developed extremely efficient means of blowing up large swaths of land. This made it easier to access buried vaults of the Ancients and a wealth of underground resources, so ravenously consumed by the furnaces of the Heavenly Forge. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Inferno                                                                                                                                                                           |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/4f189f1f-d1ed-4a6f-8097-9b797e87510c)  Leanne
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | For a Deyjan countrygirl like Leanne, the greatest possible prospect in life was to become a rich necromancer's maid. However, Kastore's coup brought about a new order, and now, with a deadly blaster in hand, the world is her oyster. |
+| **Gender**    | Female                                                                                                                                                                            |
+| **Specialty** | Lightning Bolt                                                                                                                                                                    |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/7a7395ec-db76-480c-ae1b-362064da86b0)  Sheikleen
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Enigmas like Sheikleen are not uncommon in the ranks of the Heavenly Forge. She emerged one day among the chain of command and her directives won battles, so she was universally deemed a useful asset. Still, there's always an ulterior motive with these kind of people. |
+| **Gender**    | Female                                                                                                                                                                            |
+| **Specialty** | Intelligence                                                                                                                                                                      |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/957560ee-8125-43c2-bd69-f7ee18621935)  Everest
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Everest was banished from Bracada for taking over wizards' golems and other animated servants. In the more turbulent circles of Techno Junkies, his impulses stopped sparking controversy, allowing him to perfect the art of controlling magical constructs. |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Mysticism                                                                                                                                                                         |
+
+---
+
+### ![image](https://github.com/user-attachments/assets/5be0dcee-dcbb-415b-8374-834acf9c20c8)  Kastore
+| Attribute   | Description                                                                                                                                                                         |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Biography** | Kastore is a powerful sorcerer who knows many secrets of the Ancients. He plans to conquer the world and will stop at nothing in pursuit of this goal.                             |
+| **Gender**    | Male                                                                                                                                                                              |
+| **Specialty** | Double Clone   
