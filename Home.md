@@ -46,6 +46,8 @@ Various balance changes were applied to this mod:
 For detailed information about the changes see [here](https://github.com/krs0/H3Evo/wiki/SoD-New-Objects)  
 
 ## Artifact changes:
+* New artifact type: `Fused Artifacts` - Combined artifacts that take up only 1 slot and cannot be disassembled anymore.
+> * These artifacts were changed from combined to fused: `Bow Of The Sharpshooter`,  `Ring Of The Magi`, `Cornucopia`, `Statue Of Legion`, `Elixir Of Life`, `Wizard's Well`
 * New artifact `Cursed Lamp` found on lava, gives Efreet
 * New artifact `Mirage Lamp` found on sand, gives Efreet of Genies  
 * `Boots of Speed` - Changed class from Minor to Major  
