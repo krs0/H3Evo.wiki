@@ -56,3 +56,32 @@ Terrain Restrictions: Can only appear on lava terrain.
 `Mirage Lamp` will have a 50%/50% chance of being either an `Ancient Lamp` (rewarding Master Genies) or `Cursed Lamp` (rewarding Efreet Sultans)  
 
 Terrain Restrictions: Can only appear on sand terrain.  
+
+![image](https://github.com/user-attachments/assets/aba0aa8b-5f28-4735-b585-d0e4bf63536b)  New creature bank: **Demon Domain**. Defeat a mixed inferno army to gain **Efreeti**.
+
+| Appear Chance (%) | Guards                        | Upgrade Chance (%)  | Creatures as Rewards  |
+|--------------------|------------------------------|---------------------|-----------------------|
+| 30%                | 5x pitFiend                  | N/A                 | 4x efreet             |
+|                    | 7x demon                     | 50                  |                       |
+|                    | 7x demon                     | 50                  |                       |
+|                    | 5x pitFiend                  | N/A                 |                       |
+|                    | 10x hellHound                | N/A                 |                       |
+|                    |                              |                     |                       |
+| 30%                | 7x pitFiend                  | N/A                 | 6x efreet             |
+|                    | 10x hornedDemon              | 50                  |                       |
+|                    | 10x hornedDemon              | 50                  |                       |
+|                    | 7x pitFiend                  | N/A                 |                       |
+|                    | 14x hellHound                | N/A                 |                       |
+|                    |                              |                     |                       |
+| 30%                | 10x pitLord                  | N/A                 | 8x efreet             |
+|                    | 15x hornedDemon              | 50                  |                       |
+|                    | 15x hornedDemon              | 50                  |                       |
+|                    | 10x pitLord                  | N/A                 |                       |
+|                    | 20x cerberus                 | N/A                 |                       |
+|                    |                              |                     |                       |
+| 10%                | 14x pitLord                  | N/A                 | 10x efreet            |
+|                    | 20x hornedDemon              | 50                  |                       |
+|                    | 20x hornedDemon              | 50                  |                       |
+|                    | 14x pitLord                  | N/A                 |                       |
+|                    | 28x cerberus                 | N/A                 |                       |
+
