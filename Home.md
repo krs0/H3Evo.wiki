@@ -48,11 +48,14 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 ## Artifact changes:
 * New artifact type: `Fused Artifacts` - Combined artifacts that take up only 1 slot and cannot be disassembled anymore.
-> * These artifacts were changed from combined to fused: `Bow Of The Sharpshooter`,  `Ring Of The Magi`, `Cornucopia`, `Statue Of Legion`, `Elixir Of Life`, `Wizard's Well`
-* New artifact `Cursed Lamp` found on lava, gives Efreet
-* New artifact `Mirage Lamp` found on sand, gives Efreet of Genies  
+> * These artifacts were changed from combined to fused: `Bow Of The Sharpshooter`, `Ring Of The Magi`, `Cornucopia`, `Statue Of Legion`, `Elixir Of Life`, `Wizard's Well`
 * `Boots of Speed` - Changed class from Minor to Major  
 * `Pendant Of Second Sight` - Changed class from Major to Minor
+
+## Map Objects Changes  
+* New map object `Cursed Lamp` found on lava, gives Efreeti
+* New map object `Mirage Lamp` found on sand, gives Efreeti of Genies  
+* New creature bank `Demon Domain`. Defeat a mixed inferno army to gain Efreeti. Can appear on `Lava`, `Asphalt` and `Sand` terrains.
 
 ## Faction Changes
 ### Inferno
