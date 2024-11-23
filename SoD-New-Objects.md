@@ -57,7 +57,7 @@ Terrain Restrictions: Can only appear on lava terrain.
 
 Terrain Restrictions: Can only appear on sand terrain.  
 
-![image](https://github.com/user-attachments/assets/aba0aa8b-5f28-4735-b585-d0e4bf63536b)  New creature bank: **Demon Domain**. Defeat a mixed inferno army to gain **Efreeti**.  
+## ![image](https://github.com/user-attachments/assets/aba0aa8b-5f28-4735-b585-d0e4bf63536b)  New creature bank: **Demon Domain**. Defeat a mixed inferno army to gain **Efreeti**.  
 Can appear on `Lava`, `Asphalt` and `Sand` terrains.
 
 | Appear Chance (%) | Guards                        | Upgrade Chance (%)  | Creatures as Rewards  |
