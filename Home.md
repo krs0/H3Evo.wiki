@@ -77,7 +77,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 # WoG
 From WoG only a small part is used:
-* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santagremlin`, `Sylvancentaur`, `Arcticsharpshooter`, `Lavasharpshooter`, `Nightmare`, `Hellsteed`, `Wogsorceress`, `Warzealot`, `Gorynych`, `Dracolich`
+* [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santa Gremlin`, `Sylvan Centaur`, `Arctic Sharpshooter`, `Lava Sharpshooter`, `Nightmare`, `Hellsteed`, `Wog Sorceress`, `War Zealot`, `Gorynych`, `Dracolich`
 * H3 Data patches - WoG Improvements to original Heroes III assets.
 * Map decorations - WoG Improvements to original Heroes III assets.
 * WoG Graphic Fixes - A remarkable graphical enhancement mod that upgrades numerous assets from SoD, HotA, and WoG, while also introducing a plethora of new visuals. You can find more details on the mods [official forum](http://wforum.heroes35.net/showthread.php?tid=5352&page=1).
