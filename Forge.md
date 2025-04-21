@@ -94,7 +94,7 @@
 | **Speed**             | 6                                                                                                                                                                                             |
 | **Cost**              | 185 gold                                                                                                                                                                                       |
 | **Growth**            | 7 per week                                                                                                                                                                                   |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Cyber Bloodlust**: 100% damage increase against living creatures. |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Cyber Bloodlust**: +3 Attack against living creatures. |
 
 ---
 
