@@ -30,12 +30,12 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > DD will hint regarding tile being incompatible terrain type: water/land. (unlike H3)  
 > DD on incompatible terrain (water/land) will not spend mana, movement or decrease the allowed casts per day. (unlike H3)  
 > DD will initiate a fight upon landing on tile adjacent to neutral creature  
-### *Spell Research* changes
 
+* `Spell Research` changes
 > Each Mage Guild now allows you to replace one spell with a randomly selected new spell, at a cost.  
 > The replacement spell is shown **before** confirmation, and can be rerolled **for free** a limited number of times per day depending on the spell's level.
 
-**Research Costs & Limits by Spell Level:**
+Research Costs & Limits by Spell Level:  
 
 > **Level 1 Spell Research**  
 > Cost: 1000 gold, 2 mercury, 2 sulfur, 2 crystal, 2 gems  
