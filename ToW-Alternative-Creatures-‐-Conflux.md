@@ -36,13 +36,7 @@
 | **Speed**             | 8                                                                                                                                                                   |
 | **Cost**              | 350 gold                                                                                                                                                            |
 | **Growth**            | 6 per week                                                                                                                                                          |
-| **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Casts Trawl**: Can bind enemy unit in place. Can cast Trawl twice. <br> - **Double Week Growth**: Double growth during double weeks. |  
-
-
-
-
-
-ains 15 hit points per turn.<br> - **No Melee Penalty**: No accuracy loss in close combat.<br> - **Spell After Attack**: Casts *Slow* after shooting. |  
+| **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Casts Trawl**: Can bind enemy unit in place. Can cast Trawl twice. <br> - **Double Week Growth**: Double growth during double weeks. |   
 
 
 
