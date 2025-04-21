@@ -23,7 +23,7 @@
 | **Speed**             | 9                                                                                                                                                      |
 | **Cost**              | 2000 gold                                                                                                                                             |
 | **Growth**            | 1 per week                                                                                                                                           |
-| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 20% resistance to magic.                                                        |
+| **Special Abilities** | - **Nonliving**<br> - **Magic Resistance**: 25% resistance to magic.                                                        |
 
 ## ![image](https://github.com/user-attachments/assets/90b5c922-2333-4518-b5d4-136e04eb95da)  **Dragon Golem**
 
@@ -34,7 +34,7 @@
 | **Defense Skill**     | 25                                                                                                                                                     |
 | **Damage**            | 40-50                                                                                                                                                  |
 | **Health**            | 300                                                                                                                                                    |
-| **Speed**             | 15                                                                                                                                                     |
-| **Cost**              | 4000 gold, 2 ore                                                                                                                                     |
+| **Speed**             | 12                                                                                                                                                     |
+| **Cost**              | 5000 gold, 2 ore                                                                                                                                     |
 | **Growth**            | 1 per week                                                                                                                                           |
-| **Special Abilities** | - **Nonliving**: Does not require food.<br> - **Magic Resistance**: 40% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |  
+| **Special Abilities** | - **Nonliving**<br> - **Magic Resistance**: 50% resistance to magic.<br> - **First Strike**: Attacks first in combat.        |  
