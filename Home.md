@@ -119,6 +119,18 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 * `Manticore Lair` cost reduced to 4000 Gold, 5 Wood, 5 Ore, 5 Mercury from 5000 Gold, 5 Wood, 5 Ore, 5 Mercury, 5 Sulfur  
 * `Dragon Cave` require `Labyrinth` plus `Manticore Lair` instead of `Chapel of Stilled Voices` plus * `Mage Guild level 2`  
 
+### Stronghold
+* `Ogre Fort` building cost reduced to 2000 Gold, 10 Wood from 2000 Gold, 20 Wood  
+* `Cyclops Cave` building cost reduced to 3500 Gold, 10 Ore from 3500 Gold, 20 Ore  
+
+### Fortress
+* `Upg. Gorgon Lair` building cost increased to 3000 Gold, 5 Wood, 5 Ore from 2000 Gold, 5 Wood, 5 Ore  
+* `Upg. Gorgon Lair` now requires `Basilisk Pit` plus `Marketplace` instead of `Serpent Fly Hive` plus `Resource Silo` 
+
+### Conflux
+* `Upg. Magic Lantern` now requires `Garden of Life` as well  
+* `Pyre` building cost reduced to 10000 Gold, 10 Wood, 10 Ore, 10 Mercury from 15000 Gold, 10 Wood, 10 Ore, 20 Mercury  
+
 # WoG
 From WoG only a small part is used:
 * [Neutral Creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) - `Santa Gremlin`, `Sylvan Centaur`, `Arctic Sharpshooter`, `Lava Sharpshooter`, `Nightmare`, `Hellsteed`, `Wog Sorceress`, `War Zealot`, `Gorynych`, `Dracolich`
