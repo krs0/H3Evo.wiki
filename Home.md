@@ -101,10 +101,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 ### Inferno
 * Added penalty to Lava terrain: new penalty is 125% instead of no penalty (100%)
-* `Castle Gate` building cost reduced from 10,000 Gold to 5000 Gold  
->   | Old Cost                    | New Cost                  |
->   |-----------------------------|---------------------------|
->   | 10,000 Gold, 5 Wood, 5 Ore  | 5,000 Gold, 5 Wood, 5 Ore |  
+* `Castle Gate` building cost reduced to 5,000 Gold, 5 Wood, 5 Ore from 10,000 Gold, 5 Wood, 5 Ore     
 * `Ash` now starts with Basic Fire Magic instead of Basic Eagle Eye
 
 ### Necropolis
