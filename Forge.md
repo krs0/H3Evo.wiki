@@ -94,7 +94,7 @@
 | **Speed**             | 6                                                                                                                                                                                             |
 | **Cost**              | 185 gold                                                                                                                                                                                       |
 | **Growth**            | 7 per week                                                                                                                                                                                   |
-| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Blood for the Blood God**: 100% damage increase before attacking. |
+| **Special Abilities** | - **Forge Morale**: -1 morale for Forge2K creatures when stacked with non-forge creatures. <br> - **Cyber Bloodlust**: 100% damage increase against living creatures. |
 
 ---
 
@@ -278,9 +278,9 @@
   - Knowledge: 2  
 
 - **Starting Army:**  
- - 16-22 `Grunt Soldiers`  
- - 4-6 `Cyber Dead`  
- - 2-3 `Pyro's`  
+  - 16-22 `Grunt Soldiers`  
+  - 4-6 `Cyber Dead`  
+  - 2-3 `Pyro's`  
 
 ### ![image](https://github.com/user-attachments/assets/67997188-deb2-48db-9749-b6b3c4f48216) Deckard 
 | Attribute   | Description                                                                                                                                                                         |
@@ -363,9 +363,9 @@
   - Knowledge: 2
 
 - **Starting Army:**  
- - 16-22 `Grunt Soldiers`  
- - 4-6 `Cyber Dead`  
- - 2-3 `Pyro's`  
+  - 16-22 `Grunt Soldiers`  
+  - 4-6 `Cyber Dead`  
+  - 2-3 `Pyro's`  
 
 ### ![image](https://github.com/user-attachments/assets/0150bba3-31ba-4c01-965c-675620fa0fc1)  Agar
 | Attribute   | Description                                                                                                                                                                         |
