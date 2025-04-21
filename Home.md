@@ -57,6 +57,10 @@ Research Costs & Limits by Spell Level:
 > Cost: 1000 gold, 10 mercury, 10 sulfur, 10 crystal, 10 gems  
 > Limit: 1 research per day  
 
+* Neutrals Joining changes
+> Neutral creatures will never join for free  
+> Only 50% of the stack will join
+
 # Tides of War (ToW)
 For information about the mod you can visit this page [here](https://heroes3wog.net/the-tides-of-war-download-vcmi/)  
 From ToW only new creatures are used:  
