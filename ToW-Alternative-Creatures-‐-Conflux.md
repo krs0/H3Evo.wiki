@@ -17,10 +17,10 @@
 | **Level**             | 3                                                                                                                                                 |
 | **Attack Skill**      | 10                                                                                                                                                |
 | **Defense Skill**     | 6                                                                                                                                                 |
-| **Damage**            | 2-5                                                                                                                                               |
+| **Damage**            | 3-6                                                                                                                                               |
 | **Health**            | 25                                                                                                                                                |
 | **Speed**             | 6                                                                                                                                                 |
-| **Cost**              | 210 gold                                                                                                                                          |
+| **Cost**              | 250 gold                                                                                                                                          |
 | **Growth**            | 6 per week                                                                                                                                        |
 | **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Double Week Growth**: Twice the normal growth rate during double weeks. |  
 
@@ -31,12 +31,12 @@
 | **Level**             | 3                                                                                                                                                                   |
 | **Attack Skill**      | 10                                                                                                                                                                  |
 | **Defense Skill**     | 7                                                                                                                                                                   |
-| **Damage**            | 4-5                                                                                                                                                                 |
+| **Damage**            | 3-7                                                                                                                                                                 |
 | **Health**            | 25                                                                                                                                                                  |
 | **Speed**             | 8                                                                                                                                                                   |
-| **Cost**              | 230 gold                                                                                                                                                            |
+| **Cost**              | 350 gold                                                                                                                                                            |
 | **Growth**            | 6 per week                                                                                                                                                          |
-| **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Casts Bloodlust**: Can cast Bloodlust twice. <br> - **Double Week Growth**: Double growth during double weeks. |  
+| **Special Abilities** | - **Immune to Water**: 100% resistance to water spells. <br> - **Casts Trawl**: Can bind enemy unit in place. Can cast Trawl twice. <br> - **Double Week Growth**: Double growth during double weeks. |  
 
 
 
