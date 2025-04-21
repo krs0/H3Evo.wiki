@@ -34,7 +34,7 @@
 | **Defense Skill**     | 11                                                                                                                                                                     |
 | **Damage**            | 18-24                                                                                                                                                                  |
 | **Health**            | 85                                                                                                                                                                     |
-| **Speed**             | 14                                                                                                                                                                     |
+| **Speed**             | 12                                                                                                                                                                     |
 | **Cost**              | 950 gold                                                                                                                                                               |
 | **Growth**            | 2 per week                                                                                                                                                             |
 | **Special Abilities** | - **Can Fly**: Can move over obstacles.<br> - **Spell Immunities**: Immune to Stone Gaze, Poison, Bind, Disease, Paralyze, Age, Death Cloud, Thunderbolt, Dispel Helpful, Death Stare, Acid Breath, and Acid Breath Damage. |  
