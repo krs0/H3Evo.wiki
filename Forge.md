@@ -275,7 +275,12 @@
   - Attack: 3
   - Defence: 1
   - Spellpower: 1
-  - Knowledge: 2
+  - Knowledge: 2  
+
+- **Starting Army:**  
+ - 16-22 `Grunt Soldiers`  
+ - 4-6 `Cyber Dead`  
+ - 2-3 `Pyro's`  
 
 ### ![image](https://github.com/user-attachments/assets/67997188-deb2-48db-9749-b6b3c4f48216) Deckard 
 | Attribute   | Description                                                                                                                                                                         |
@@ -356,6 +361,11 @@
   - Defence: 0
   - Spellpower: 3
   - Knowledge: 2
+
+- **Starting Army:**  
+ - 16-22 `Grunt Soldiers`  
+ - 4-6 `Cyber Dead`  
+ - 2-3 `Pyro's`  
 
 ### ![image](https://github.com/user-attachments/assets/0150bba3-31ba-4c01-965c-675620fa0fc1)  Agar
 | Attribute   | Description                                                                                                                                                                         |
