@@ -94,7 +94,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 ### Rampart
 * `Enchanted Spring` cost reduced to 2000 Gold, 5 Crystals from 2000 Gold, 10 Crystals  
 * `Unicorn Glade` cost reduced to 4000 Gold, 5 Wood, 5 Ore, 5 Gems from 4000 Gold, 5 Wood, 5 Ore, 10 Gems  
-* `Dragon Cliffs` require `Unicorn Glade` instead of * `Dendroid Arches` plus * `Mage Guild level 2`  
+* `Dragon Cliffs` require `Unicorn Glade` instead of `Dendroid Arches` plus `Mage Guild level 2`  
 
 ### Tower
 * `Mage Tower` cost reduced to 2000 Gold, 5 Wood, 5 Ore, 1 Mercury, 1 Sulfur, 1 Crystal, 1 Gem from 2000 Gold, 5 Wood, 5 Ore, 5 Mercury, 5 Sulfur, 5 Crystals, 5 Gems  
@@ -115,6 +115,9 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 
 ### Dungeon
 * `Mana Vortex` building cost increased from 1000 to 2500 gold  
+* `Labyrinth` cost reduced to 3000 Gold, 5 Ore, 5 Gems from 4000 Gold, 10 Ore, 10 Gems  
+* `Manticore Lair` cost reduced to 4000 Gold, 5 Wood, 5 Ore, 5 Mercury from 5000 Gold, 5 Wood, 5 Ore, 5 Mercury, 5 Sulfur  
+* `Dragon Cave` require `Labyrinth` plus `Manticore Lair` instead of `Chapel of Stilled Voices` plus * `Mage Guild level 2`  
 
 # WoG
 From WoG only a small part is used:
