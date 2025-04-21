@@ -103,6 +103,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 * Added penalty to Lava terrain: new penalty is 125% instead of no penalty (100%)
 * `Castle Gate` building cost reduced to 5,000 Gold, 5 Wood, 5 Ore from 10,000 Gold, 5 Wood, 5 Ore     
 * `Ash` now starts with Basic Fire Magic instead of Basic Eagle Eye
+* `Heretic` hero class stating stats changed to 1 Attack, 1 Defence, 2 Spell Power, 2 Knowledge	
 
 ### Necropolis
 * `Skeleton transformer` building cost increased from 1000 to 1500 gold
@@ -115,6 +116,7 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 * `Labyrinth` cost reduced to 3000 Gold, 5 Ore, 5 Gems from 4000 Gold, 10 Ore, 10 Gems  
 * `Manticore Lair` cost reduced to 4000 Gold, 5 Wood, 5 Ore, 5 Mercury from 5000 Gold, 5 Wood, 5 Ore, 5 Mercury, 5 Sulfur  
 * `Dragon Cave` require `Labyrinth` plus `Manticore Lair` instead of `Chapel of Stilled Voices` plus * `Mage Guild level 2`  
+* `Synca` starting skills changed to `Advanced Leadership` from `Basic Leadership` and `Basic Scholar`
 
 ### Stronghold
 * `Ogre Fort` building cost reduced to 2000 Gold, 10 Wood from 2000 Gold, 20 Wood  
