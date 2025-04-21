@@ -21,7 +21,7 @@
 | **Speed**             | 5                                                                                                                                                                                            |
 | **Cost**              | 1,400 gold, 1 ore                                                                                                                                                                             |
 | **Growth**            | 2 per week                                                                                                                                                                                    |
-| **Special Abilities** | - **Casts (1)**: Can cast spells once in battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 30% bonus to Destroy Undead spell power. |
+| **Special Abilities** | - Casts **Destroy Undead**: Casts Destroy Undead spell at the beginning of battle. <br> - **Destroy Power**: 50% bonus to Destroy Undead spell power. -  Increases morale by +1 for the allied army. (Stacks with Angel's +1 morale increase) |
 
 
 ### ![image](https://github.com/user-attachments/assets/7ab5e64d-c4ba-4c4c-bb6a-4a21f2147c91)  **Paladin**
@@ -36,4 +36,4 @@
 | **Speed**             | 7                                                                                                                                                                                               |
 | **Cost**              | 3,000 gold, 2 ore                                                                                                                                                                                |
 | **Growth**            | 2 per week                                                                                                                                                                                       |
-| **Special Abilities** | - **Casts (2)**: Can cast spells twice in battle. <br> - **Casts Prayer**: Hero casts Prayer spell at the start of battle. <br> - **Destroy Undead**: Casts Destroy Undead spell (3 times). <br> - **Destroy Power**: 50% bonus to Destroy Undead spell power. |  
+| **Special Abilities** | - Casts **Destroy Undead**: Casts Destroy Undead spell at the beginning of battle.<br> - **Destroy Power**: 50% bonus to Destroy Undead spell power.<br>- **Casts Prayer**: Hero casts Prayer spell at the start of battle.<br> - Increases morale by +1 for the allied army. (Stacks with Angel's +1 morale increase)|  
