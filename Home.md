@@ -88,6 +88,17 @@ For detailed information about the changes see [here](https://github.com/krs0/H3
 * New creature bank `Demon Domain`. Defeat a mixed inferno army to gain Efreeti. Can appear on `Lava`, `Asphalt` and `Sand` terrains.
 
 ## Faction Changes
+### Castle
+* `Griffin Tower` now requires `Guardhouse`  
+
+### Rampart
+* `Enchanted Spring` cost reduced to 2000 Gold, 5 Crystals from 2000 Gold, 10 Crystals  
+* `Unicorn Glade` cost reduced to 4000 Gold, 5 Wood, 5 Ore, 5 Gems from 4000 Gold, 5 Wood, 5 Ore, 10 Gems  
+* `Dragon Cliffs` require `Unicorn Glade` instead of * `Dendroid Arches` plus * `Mage Guild level 2`  
+
+### Tower
+* `Mage Tower` cost reduced to 2000 Gold, 5 Wood, 5 Ore, 1 Mercury, 1 Sulfur, 1 Crystal, 1 Gem from 2000 Gold, 5 Wood, 5 Ore, 5 Mercury, 5 Sulfur, 5 Crystals, 5 Gems  
+
 ### Inferno
 * Added penalty to Lava terrain: new penalty is 125% instead of no penalty (100%)
 * `Castle Gate` building cost reduced from 10,000 Gold to 5000 Gold  
