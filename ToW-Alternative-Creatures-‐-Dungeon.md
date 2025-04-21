@@ -22,7 +22,7 @@
 | **Speed**             | 5                                                                                                                                                                                 |
 | **Cost**              | 450 gold                                                                                                                                                                          |
 | **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 25). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br>  |  
+| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize once (spellpower 25). Lasts 3 turns.<br> - **Fearless**: Immune to fear.<br>  |  
 
 ## ![image](https://github.com/user-attachments/assets/5868b331-f590-415b-b08e-f735211f95a5)  **Alhoon**
 
@@ -36,5 +36,5 @@
 | **Speed**             | 6                                                                                                                                                                                 |
 | **Cost**              | 550 gold                                                                                                                                                                          |
 | **Growth**            | 3 per week                                                                                                                                                                        |
-| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize 2 times (spellpower 50). Lasts 3 turns.<br> - **Fearless**: Immune to fear at higher experience levels.<br>  |  
+| **Special Abilities** | - **Casts Hypnotize**: Casts Hypnotize 2 times (spellpower 50). Lasts 3 turns.<br> - **Fearless**: Immune to fear.<br>  |  
 
