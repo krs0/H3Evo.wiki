@@ -14,8 +14,8 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 
 ## Notable missing HotA features from VCMI  
 * Factory faction  
-* Spell research  
 * Arena mode  
+* Spell research functions a little differently
 
 ## Changes
 * **Warehouses** reward random number of resources (they behave more like a windmill for one resource).  
@@ -29,7 +29,33 @@ For detailed information on the Horn of the Abyss mod, you can visit the officia
 > DD doesn't work into tiles under Fog of War (unlike H3) 
 > DD will hint regarding tile being incompatible terrain type: water/land. (unlike H3)  
 > DD on incompatible terrain (water/land) will not spend mana, movement or decrease the allowed casts per day. (unlike H3)  
-> DD will initiate a fight upon landing on tile adjacent to neutral creature    
+> DD will initiate a fight upon landing on tile adjacent to neutral creature  
+### *Spell Research* changes
+
+> Each Mage Guild now allows you to replace one spell with a randomly selected new spell, at a cost.  
+> The replacement spell is shown **before** confirmation, and can be rerolled **for free** a limited number of times per day depending on the spell's level.
+
+**Research Costs & Limits by Spell Level:**
+
+> **Level 1 Spell Research**  
+> Cost: 1000 gold, 2 mercury, 2 sulfur, 2 crystal, 2 gems  
+> Limit: 2 researches per day  
+>
+> **Level 2 Spell Research**  
+> Cost: 1000 gold, 4 mercury, 4 sulfur, 4 crystal, 4 gems  
+> Limit: 2 researches per day  
+>
+> **Level 3 Spell Research**  
+> Cost: 1000 gold, 6 mercury, 6 sulfur, 6 crystal, 6 gems  
+> Limit: 2 researches per day  
+>
+> **Level 4 Spell Research**  
+> Cost: 1000 gold, 8 mercury, 8 sulfur, 8 crystal, 8 gems  
+> Limit: 2 researches per day  
+>
+> **Level 5 Spell Research**  
+> Cost: 1000 gold, 10 mercury, 10 sulfur, 10 crystal, 10 gems  
+> Limit: 1 research per day  
 
 # Tides of War (ToW)
 For information about the mod you can visit this page [here](https://heroes3wog.net/the-tides-of-war-download-vcmi/)  
